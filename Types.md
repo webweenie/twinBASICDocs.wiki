@@ -18,7 +18,7 @@ Data types help make programming easier. For example, when a variable is declare
 >
 
 > ## <a id="decimal"></a>Decimal ##
-> A Decimal data type is a 14 byte number with a range of +/-79,228,162,514,264,337,593,543,950,335 with no decimal point; +/-7.9228162514264337593543950335 with 28 places to the right of the decima. The smallest, non-zero, absolute value is +/-0.0000000000000000000000000001.
+> A Decimal data type is a 128 bit number with a range of +/-79,228,162,514,264,337,593,543,950,335 with no decimal point; +/-7.9228162514264337593543950335 with 28 places to the right of the decimal. The smallest, non-zero, absolute value is +/-0.0000000000000000000000000001.
 >
 
 > ## <a id="double"></a>Double ##
@@ -35,6 +35,14 @@ Data types help make programming easier. For example, when a variable is declare
 
 > ## <a id="long"></a>Long ##
 > A Long data type (sometimes referred to as a Long Integer) is a 32 bit, signed, 4 byte, number with a range of -2,147,483,648 and 2,147,483,647.
+>
+
+> ## <a id="longlong"></a>LongLong ##
+> The LongLong data type is new to twinBASIC and is not supported in VB6. LongLong is a 64 bit, signed, number with a range of -9,223,372,036,854,775,808 and 9,223,372,036,854,775,807.
+>
+
+> ## <a id="longptr"></a>LongPtr ##
+> The LongPtr data type is new to twinBASIC and is not supported in VB6. A LongPtr is automatically sized to either 32-bits on 32-bit architecture and 64-bit on 64-bit architecture.
 >
 
 > ## <a id="object"></a>Object ##
