@@ -7,7 +7,7 @@ Because of the necessary differences between the two languages, we have begun wr
 
 Thank you for supporting twinBASIC; and welcome to the family.
 
-## [Controls](controls.md)
+## [Controls](controls)
 Controls are reusable components developers can use in their applications. Controls are often visible on the application form and provide an interaction for the user. However, some controls, the timer control for instance, are not visible to the end user. Using controls can significantly reduce the effort required to build an application in twinBASIC.
 
 ## [Objects](objects.md)
