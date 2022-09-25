@@ -1,4 +1,4 @@
-# twinBASICDocs - Methods #
+# twinBASIC Methods #
 A method is an action that an object can perform. For example, the SetFocus method of the TextBox control will move the input cursor to the textbox so the user can enter data into it.
 
 ---
