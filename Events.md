@@ -1609,8 +1609,8 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="keydown"></a><a id="keyup"></a>KeyDown, KeyUp Events ##
 > ### Inputs ###
-> - **KeyCode**: [Integer](types.md#integer) - the ASCII value of the key pressed.
-> - **Shift**: [KeyMask](constants.md#keymask) - the bitwise value representing all of the shifting keys pressed.
+> - **KeyCode**: [Integer](types#integer) - the ASCII value of the key pressed.
+> - **Shift**: [KeyMask](constants#keymask) - the bitwise value representing all of the shifting keys pressed.
 >
 > ### Outputs ###
 > None
