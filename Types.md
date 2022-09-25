@@ -38,7 +38,7 @@ Data types help make programming easier. For example, when a variable is declare
 >
 
 > ## <a id="object"></a>Object ##
-> An Object data type...
+> An Object data type is a generic object that implements a COM interface. Any type of COM object can be stored in an object of type Object. 
 >
 
 > ## <a id="single"></a>Single ##
@@ -46,7 +46,7 @@ Data types help make programming easier. For example, when a variable is declare
 >
 
 > ## <a id="stdpicture"></a>StdPicture ##
-> xxx.
+> StdPicture is a class that holds a picture object. The StdPicture interface supplies several useful properties such as the Height and Width of the picture.
 >
 
 > ## <a id="string"></a>String ##
@@ -67,8 +67,4 @@ Data types help make programming easier. For example, when a variable is declare
 
 > ## <a id="variant"></a>Variant ##
 > A variant is a generic data type that can store any time of data or object. Variants use 22 bytes of memory. If the Variant contains a string, the Variant will also use one byte of memory per character in the string. If the Variant contains numbers, it can store the same data as a Double.
->
-
-> ## <a id="windowelement"></a>WindowElement ##
-> A WindowElement is...
 >
