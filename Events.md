@@ -1,4 +1,4 @@
-# twinBASIC Docs - Events #
+# twinBASIC Events #
 Event procedures are special subroutines that objects call automatically when a pre-defined action occurs. 
 
 ---
