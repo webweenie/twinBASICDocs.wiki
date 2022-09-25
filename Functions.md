@@ -1,4 +1,4 @@
-# twinBASICDocs - Functions #
+# twinBASIC Functions #
 .
 
 ---
