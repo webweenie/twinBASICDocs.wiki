@@ -1,4 +1,4 @@
-# twinBASICDocs - Constants #
+# twinBASIC Constants #
 trueBASIC has many built-in constants. Using constants, gives the developer a readable value that is easy to understand. Without constants, many properties would require integers to be used to represent the various states, making the code harder to write and understand later.
 
 ---
