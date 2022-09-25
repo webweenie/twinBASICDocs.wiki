@@ -1,4 +1,4 @@
-# twinBASICDocs - Collections #
+# twinBASIC Collections #
 Collections are...
 
 ---
