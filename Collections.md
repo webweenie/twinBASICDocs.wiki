@@ -1,5 +1,5 @@
 # twinBASIC Collections #
-Collections are...
+Collections are groups of items of the same type. Examples of collections include arrays, items in a list view, and the tabs in a tabstrip control.
 
 ---
 
