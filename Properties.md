@@ -1,4 +1,4 @@
-# twinBASICDocs - Properties #
+# twinBASIC Properties #
 A property is an attribute of an object. Objects, such as controls, can have any number of attributes which can be set by using the appropriate property. For example, the TextBox control has a Text property that allows the TextBox to be populated.
 
 Properties are accessed using dot notation, as shown in the example below, which sets the text property of the Text1 object to the string, Hello World!:
