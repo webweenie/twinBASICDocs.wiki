@@ -1,5 +1,5 @@
 # twinBASIC Functions #
-.
+twinBASIC includes many built-in functions that simplify common tasks such as string manipulation, mathematical operations, and data type conversion. Functions return a value.
 
 ---
 
