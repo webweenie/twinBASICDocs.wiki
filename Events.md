@@ -1643,7 +1643,7 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="keypress"></a>KeyPress ##
 > ### Inputs ###
-> - **KeyASCII**: Integer - the ASCII value of the key pressed.
+> - **KeyASCII**: [Integer](types#integer) - the ASCII value of the key pressed.
 > ### Outputs ###
 >
 > The KeyPress event is similar to the KeyDown, but it happens after the KeyDown event and it passes in the ASCII value of the key pressed via the KeyASCII property. Unlike the KeyDown and KeyUp events, the ASCII value passed into the KeyPress event will be case sensitive. Setting this property to 0 (zero) within the keypress event will nullify the keypress and, effectively, ignore it.
@@ -1792,10 +1792,10 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="mousedown"></a><a id="mouseup"></a>MouseDown, MouseUp Events ##
 > ### Inputs ###
-> - **Button**: Integer - the ASCII value of the key pressed.
-> - **Shift**: Integer - the bitwise value representing all of the shifting keys pressed.
-> - **X**: Integer - the number of pixels the mouse is from the left edge of the object's container
-> - **Y**: Integer - the number of pixels the mouse is from the top edge of the object's container
+> - **Button**: [Integer](types#integer) - the ASCII value of the key pressed.
+> - **Shift**: [Integer](types#integer) - the bitwise value representing all of the shifting keys pressed.
+> - **X**: [Integer](types#integer) - the number of pixels the mouse is from the left edge of the object's container
+> - **Y**: [Integer](types#integer) - the number of pixels the mouse is from the top edge of the object's container
 > ### Outputs ###
 > None
 >
@@ -1815,10 +1815,10 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="mousemove"></a>MouseMove ##
 > ### Input Parameters ###
-> - **Button**: Integer - the ASCII value of the key pressed.
-> - **Shift**: Integer - the bitwise value representing all of the shifting keys pressed.
-> - **X**: Integer - the number of pixels the mouse is from the left edge of the object's container
-> - **Y**: Integer - the number of pixels the mouse is from the top edge of the object's container
+> - **Button**: [Integer](types#integer) - the ASCII value of the key pressed.
+> - **Shift**: [Integer](types#integer) - the bitwise value representing all of the shifting keys pressed.
+> - **X**: [Integer](types#integer) - the number of pixels the mouse is from the left edge of the object's container
+> - **Y**: [Integer](types#integer) - the number of pixels the mouse is from the top edge of the object's container
 >
 > The MouseMove event is raised when the mouse is moved over the object. The MouseMove event has several parameters that provide useful information to the event. The Button parameter is an integer value that represents which button was pressed. The possible values are 1 = Left button, 2 = Right button, and 4 = Center button. See the KeyDown event for information on using bitwise boolean logic to determine which buttons were pressed. The Shift parameter works the same way for the MouseMove as it does for the KeyPress. Again, see the KeyPress event for help determining which shifting keys are being pressed. The X and Y parameters provide the location of the mouse as it moves.
 >
