@@ -4,6 +4,7 @@ BASIC doesn't support the Try-Catch method of error handling found in some of th
 - segregate the error handling into a single block of code for each procedure.
 - allow you to easily retry if something fails and you can fix it.
 - provide for the ability to clean things up prior to exiting the procedure.
+
 When implementing this method, you won't write any subroutines, except for your event handlers. Everything you would normally write as a subroutine will be written as a function that will return True if everything was successful and False if it wasn't.
 
 Below is an explanation for each line of code in the code block you will find lower on the page. To get started, create a new Standard EXE project and paste the second block of code below into it.
