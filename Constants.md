@@ -247,7 +247,7 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbDockTop = 2
 >
 
-## <a id="mousepointer"></a>Mouse Pointer ##
+## <a id="MousePointerConstants"></a>Mouse Pointer ##
 > - vbArrow = 1 (Normal arrow)
 > - vbArrowHourglass = 13 (Arrow with hourglass)
 > - vbArrowQuestion = 14 (Arrow with question mark)
