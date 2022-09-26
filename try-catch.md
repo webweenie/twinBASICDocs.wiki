@@ -65,8 +65,9 @@ Below is an explanation for each line of code in the code block you will find lo
 27    End Function
 ```
 
-Below is a clean version of the code you can copy and paste into your project. The function declaration is excluded, as are the line numbers and all of the testing code.
+Below is a clean version of the code you can copy and paste into your project. The line numbers are excluded, as is all of the testing code.
 ```vb
+Function functionTemplate() as Boolean
     try:
     On Error GoTo catch
         'put the code for your procedure here
@@ -77,4 +78,5 @@ Below is a clean version of the code you can copy and paste into your project. T
         e.Number = Err.Number
     finally:
         Return e.Number > 0
+End Function
 ```
