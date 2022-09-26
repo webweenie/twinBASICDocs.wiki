@@ -1,5 +1,5 @@
 # twinBASIC Language Reference
-twinBASIC is a modern version of the classic BASIC programming language. While we are working hard to make twinBASIC 100% *backwards* compatibile with existing VB6 and VBA projects, it is never going to be exactly like VB6 in every respect. For example, unlike VB6, twinBASIC supports variable initialization on the same line as the variable declaration:
+twinBASIC is a modern version of the classic BASIC programming language. While we are working hard to make twinBASIC 100% **backward** compatibile with existing VB6 and VBA projects, it is never going to be exactly like VB6 in every respect. For example, unlike VB6, twinBASIC supports variable initialization on the same line as the variable declaration:
 ```vb
 Dim strMyVariable as String = "Hello World!"
 ```
