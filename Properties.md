@@ -225,7 +225,9 @@ Dim strMyText as String = Text1.text
 > - [vbAlignment](constants#alignment)
 >
 > #### CheckBox and RadioButton ####
-> Justifies the CheckBox or RadioButton to the right or left of the caption text. *Note: The CheckBox and RadioButton only support the values for Left and Right. Assigning a value of Center will cause the control to be set to Left justification.
+> Justifies the CheckBox or RadioButton to the right or left of the caption text. 
+>
+> **Note**: The CheckBox and RadioButton only support the values for Left and Right. Assigning a value of Center will cause the control to be set to Left justification.
 >
 
 <!---
