@@ -9,14 +9,14 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > 
 
 ## <a id="alignment"></a>Alignment ##
-> - vbFixedSingleBorder = 1 - Left align data in the control
-> - vbNoBorder = 0 - Right align data in the control
->
-
-## <a id="controlborderstyleconstants"></a>ControlBorderStyleConstants ##
 > - vbLeftJustify = 0 - Left align data in the control
 > - vbRightJustify = 1 - Right align data in the control
 > - vbCenter = 2 - Center data in the control
+>
+
+## <a id="controlborderstyleconstants"></a>ControlBorderStyleConstants ##
+> - vbFixedSingleBorder = 1 - Left align data in the control
+> - vbNoBorder = 0 - Right align data in the control
 >
 
 ## <a id="character"></a>Character ##
