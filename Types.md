@@ -8,7 +8,6 @@ Data types help make programming easier. For example, when a variable is declare
 > ## <a id="byte"></a>Byte ##
 > A Byte data type is an 8 bit, unsigned, 1 byte, number with a range of 0 to 255.
 >
-
 > ## <a id="currency"></a>Currency ##
 > A Currency data type is an 8 byte number with a range of -922,337,203,685,477.5808 to 922,337,203,685,477.5807.
 >
