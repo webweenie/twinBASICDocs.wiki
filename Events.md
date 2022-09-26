@@ -497,12 +497,17 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="Change"></a>Change ##
 > ### Inputs ###
-> -
+> None
 > ### Outputs ###
-> -
+> None
 >
-> The Change Event method...
+> The Change event is raised when the data in a control is changed
 >
+> #### ComboBox ####
+> 
+> The Change event for a ComboBox is raised when the data in the textbox area of the combo box is edited.
+>
+> **Note**: The Change event is not raised when an item is selected using a mouse or the keyboard. To detect a change in which item is selected use the [Click](#click) event.
 
 <!---
 ## <a id="Change Event (ActiveX Controls)"></a>Change Event (ActiveX Controls) ##
@@ -863,9 +868,9 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="DblClick"></a>DblClick ##
 > ### Inputs ###
-> -
+> None
 > ### Outputs ###
-> -
+> None
 >
 > the DblClick event is raised when the primary (usually left) mouse button is pressed quickly over an object twice.
 >
@@ -1119,9 +1124,9 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="DropDown"></a>DropDown ##
 > ### Inputs ###
-> -
+> None
 > ### Outputs ###
-> -
+> None
 >
 > The DropDown Event method...
 >
@@ -1772,9 +1777,9 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="lostfocus"></a>LostFocus ##
 > ### Inputs ###
-> -
+> None
 > ### Outputs ###
-> -
+> None
 >
 > The LostFocus event is raised when the object loses focus. An object can lose focus when the user clicks the mouse on something else or uses the tab key to move the input selector.
 >
@@ -3096,9 +3101,9 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="Scroll"></a>Scroll ##
 > ### Inputs ###
-> -
+> None
 > ### Outputs ###
-> -
+> None
 >
 > The Scroll method...
 >
