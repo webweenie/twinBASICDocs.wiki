@@ -7,7 +7,7 @@ BASIC doesn't support the Try-Catch method of error handling found in some of th
 
 When implementing this method, you won't write any subroutines, except for your event handlers. Everything you would normally write as a subroutine will be written as a function that will return True if everything was successful and False if it wasn't.
 
-Below is an explanation for each line of code in the code block you will find lower on the page. To get started, create a new Standard EXE project and paste the second block of code below into it.
+Below is an explanation for each line of code in the code block you will find lower on the page. To get started, read the notes below while you examine each line of code.
 
 1. make sure your form is named "form" so this form.load event will be raised..
 1. just as part of our example, we will create a variable to hold the results from our function.
@@ -38,6 +38,9 @@ Below is an explanation for each line of code in the code block you will find lo
 1. end the function
 
 ### Code with line numbers ###
+
+The numbered list above maps to the line numbers below.
+
 ```vb
 01    Private Sub Form_Load() Handles Form.Load
 02        Dim fWasItAnError As Boolean = ErrorHandlingTest()
@@ -68,6 +71,9 @@ Below is an explanation for each line of code in the code block you will find lo
 27    End Function
 ```
 ### Code without line numbers that can be pasted into a new, empty project for you to try ###
+
+After you have read the description above, you can try it yourself by pasting the code below into the Form code window of a new Standard EXE project.
+
 ```vb
     Private Sub Form_Load() Handles Form.Load
         Dim fWasItAnError As Boolean = ErrorHandlingTest()
@@ -98,7 +104,9 @@ Below is an explanation for each line of code in the code block you will find lo
     End Function
 ```
 ### Clean version to use as a template ###
+
 Below is a clean version of the code you can copy and paste into your project. The line numbers are excluded, as is all of the testing code.
+
 ```vb
 Function functionTemplate() as Boolean
     try:
@@ -110,7 +118,7 @@ Function functionTemplate() as Boolean
         e.Description = Err.Description
         e.Number = Err.Number
         'put your error handling code, including any cleanup needed to retry here.
-        'if you are going to retry, make sure 1) you don't let yourself get stuck in an infinite loop, and 2) you end this section with
+        'if you are going to retry, make sure 1) you don't let yourself get stuck in an infinite loop, and 2) you use the statement below to try again
         'GoTo try
     finally: 
         Return e.Number = 0
