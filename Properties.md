@@ -4213,7 +4213,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="FontSize"></a>FontSize ##
 > ### Data Type ###
-> -[Single]types#single
+> - [Single]types#single
 >
 > The FontSize property sets and gets the size of the font for the text in the control, in points. 
 >
