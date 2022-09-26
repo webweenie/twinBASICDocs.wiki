@@ -3373,7 +3373,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="dock"></a>Dock Property ##
 > ### Data Type ###
-> [DockMode](constants_enumerations#dockmode)
+> [DockMode](constants#dockmode)
 > ### Description ###
 > Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container. There are six potential values for the Dock property: VBDockNone, VBDockLeft, VBDockTop, VBDockRight, VBDockBottom, and VBDockFill.
 > 
@@ -6437,7 +6437,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="mousepointer"></a>MousePointer Property ##
 > ### Data Type ###
-> [MousePointerConstants](constants_enumerations#MousePointerConstants)
+> [MousePointerConstants](constants#MousePointerConstants)
 > ### Description ###
 > MousePointerConstant property. Gets and sets the look of the mouse pointer when the mouse is over the object.
 > 
