@@ -4170,14 +4170,14 @@ Dim strMyText as String = Text1.text
 > The Font, FontBand, FontFixed, FontHeader Properties (MSHFlexGrid) method...
 >
 --->
-<!---
+
 ## <a id="FontBold, FontItalic, FontStrikethru, FontUnderline Properties"></a>FontBold, FontItalic, FontStrikethru, FontUnderline Properties ##
 > ### Data Type ###
-> -
+> - [Boolean](types#boolean)
 >
-> The FontBold, FontItalic, FontStrikethru, FontUnderline Properties method...
+> The FontBold, FontItalic, FontStrikethru, FontUnderline properties are all read/write at runtime and turn the various font effects on or off.
 >
---->
+
 <!---
 ## <a id="FontCount Property"></a>FontCount Property ##
 > ### Data Type ###
