@@ -247,6 +247,26 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbDockTop = 2
 >
 
+## <a id="mousepointer"></a>Mouse Pointer ##
+> - vbArrow = 1 (Normal arrow)
+> - vbArrowHourglass = 13 (Arrow with hourglass)
+> - vbArrowQuestion = 14 (Arrow with question mark)
+> - vbCrosshair = 2 (Cross)
+> - vbCustom = 99 (Custom icon specified by the MouseIcon property)
+> - vbDefault = 0 (The operating decides what mouse pointer to use.)
+> - vbHourglass = 11 (Hourglass)
+> - vbIbeam = 3 (I-beam)
+> - vbIconPointer = 4 (Icon)
+> - vbNoDrop = 12 (No drop)
+> - vbSizeAll = 15 (Size all)
+> - vbSizeNESW = 6 (Size NE, SW)
+> - vbSizeNS = 7 (Size N, S)
+> - vbSizeNWSE = 8 (Size NW, SE)
+> - vbSizePointer = 5 (Size)
+> - vbSizeWE = 9 (Size W, E)
+> - vbUpArrow = 10 (Up arrow)
+>
+
 ## <a id="msgbox"></a>MsgBox ##
 > - vbAbortRetryIgnore = 2 (Abort, Retry, and Ignore buttons)
 > - vbApplicationModal = 0 (Application modal message box (default))
@@ -278,26 +298,6 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbOK = 1 (OK button was pressed)
 > - vbRetry = 4 (Retry button was pressed)
 > - vbYes = 6 (Yes button was pressed)
->
-
-## <a id="mousepointer"></a>Mouse Pointer ##
-> - vbArrow = 1 (Normal arrow)
-> - vbArrowHourglass = 13 (Arrow with hourglass)
-> - vbArrowQuestion = 14 (Arrow with question mark)
-> - vbCrosshair = 2 (Cross)
-> - vbCustom = 99 (Custom icon specified by the MouseIcon property)
-> - vbDefault = 0 (The operating decides what mouse pointer to use.)
-> - vbHourglass = 11 (Hourglass)
-> - vbIbeam = 3 (I-beam)
-> - vbIconPointer = 4 (Icon)
-> - vbNoDrop = 12 (No drop)
-> - vbSizeAll = 15 (Size all)
-> - vbSizeNESW = 6 (Size NE, SW)
-> - vbSizeNS = 7 (Size N, S)
-> - vbSizeNWSE = 8 (Size NW, SE)
-> - vbSizePointer = 5 (Size)
-> - vbSizeWE = 9 (Size W, E)
-> - vbUpArrow = 10 (Up arrow)
 >
 
 ## <a id="prborientation"></a>PrbOrientation ##
