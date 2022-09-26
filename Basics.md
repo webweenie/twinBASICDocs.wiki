@@ -6,7 +6,7 @@ Dim sVeryLongString As String = "This is an example of a very long string that h
                                 "split into multiple lines to make the code easier to read."
 ```
 ## Combining statements into one line
-Multiple statements can be combined onto a single line, as in the example below. Notice the three variables are all dimensioned on the same line and, within the For statement, iResult is increased by the value of i and the results are printed to the debug window.
+Multiple statements can be combined onto a single line, as in the example below. Notice the three variables are all dimensioned on the same line and, within the For statement, iResult is increased by the value of i and the results are printed to the debug window, with both statements on a single line.
 ```vb
         Dim i As Long: Dim iMax As Long = 10: Dim iResult As Long
         For i = 1 To iMax
