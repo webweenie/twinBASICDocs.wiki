@@ -201,8 +201,9 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > ### Outputs ###
 > None
 > 
-> The Move method is used
+> The Move method is used to move a control within its container. It can also, optionally, resize the control at the same time.
 > 
+> **Note**: Left is a required parameter. The remaining parameters are optional.
 
 ## <a id="paintpicture"></a>PaintPicture ##
 > ### Inputs ###
