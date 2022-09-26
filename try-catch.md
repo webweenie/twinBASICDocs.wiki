@@ -1,5 +1,5 @@
 # Imitating a Try-Catch #
-BASIC doesn't support the Try-Catch method of error handling. However, imitating one is possible, and provides some benefits over the traditional method. For example, using the try-catch method allows you to:
+BASIC doesn't support the Try-Catch method of error handling found in some of the newer languages. However, imitating one is possible, and provides some benefits over the traditional method. For example, using the try-catch method allows you to:
 - make all of your procedures more consistent in how they handle errors
 - segregate the error handling into a single block of code
 - provide for the ability to clean things up prior to exiting the procedure.
