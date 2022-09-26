@@ -4171,7 +4171,7 @@ Dim strMyText as String = Text1.text
 >
 --->
 
-## <a id="FontBold, FontItalic, FontStrikethru, FontUnderline Properties"></a>FontBold, FontItalic, FontStrikethru, FontUnderline Properties ##
+## <a id="FontBold"></a><a id="FontItalic"></a><a id="FontStrikethru"></a><a id="FontUnderline"></a>FontBold, FontItalic, FontStrikethru, FontUnderline Properties ##
 > ### Data Type ###
 > - [Boolean](types#boolean)
 >
