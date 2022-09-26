@@ -5218,14 +5218,13 @@ Dim strMyText as String = Text1.text
 > The Instancing Property method...
 >
 --->
-<!---
+
 ## <a id="IntegralHeight"></a>IntegralHeight ##
 > ### Data Type ###
 > -
 >
 > The IntegralHeight Property method...
->
---->
+
 <!---
 ## <a id="IntegralHeight Property (DataRepeater Control)"></a>IntegralHeight Property (DataRepeater Control) ##
 > ### Data Type ###
@@ -5370,14 +5369,14 @@ Dim strMyText as String = Text1.text
 > The Item Property (RDO) method...
 >
 --->
-<!---
+
 ## <a id="ItemData"></a>ItemData ##
 > ### Data Type ###
 > -
 >
 > The ItemData Property method...
 >
---->
+
 <!---
 ## <a id="Join"></a>Join ##
 > ### Data Type ###
@@ -5554,14 +5553,6 @@ Dim strMyText as String = Text1.text
 > The LBound Property method...
 >
 --->
-<!---
-## <a id="Left Property (VBA Add-In Object Model)"></a>Left Property (VBA Add-In Object Model) ##
-> ### Data Type ###
-> -
->
-> The Left Property (VBA Add-In Object Model) method...
->
---->
 
 ## <a id="left"></a><a id="top"></a>Left and Top ##
 > ### Data Type ###
@@ -5570,14 +5561,6 @@ Dim strMyText as String = Text1.text
 > Gets and sets the left or top position of the object, relative to the container, in pixels.
 > 
 
-<!---
-## <a id="Left, Top Properties (ActiveX Controls)"></a>Left, Top Properties (ActiveX Controls) ##
-> ### Data Type ###
-> -
->
-> The Left, Top Properties (ActiveX Controls) method...
->
---->
 <!---
 ## <a id="LeftCol"></a>LeftCol ##
 > ### Data Type ###
@@ -5770,14 +5753,14 @@ Dim strMyText as String = Text1.text
 > The LinkTopic Property method...
 >
 --->
-<!---
+
 ## <a id="List"></a>List ##
 > ### Data Type ###
 > -
 >
 > The List Property method...
 >
---->
+
 <!---
 ## <a id="ListCount"></a>ListCount ##
 > ### Data Type ###
@@ -5882,14 +5865,14 @@ Dim strMyText as String = Text1.text
 > The LocationType Property method...
 >
 --->
-<!---
+
 ## <a id="Locked"></a>Locked ##
 > ### Data Type ###
 > -
 >
 > The Locked Property method...
 >
---->
+
 <!---
 ## <a id="Locked"></a>Locked ##
 > ### Data Type ###
@@ -9675,14 +9658,14 @@ Text1.Text = "Hello World"
 > The Sort Property (MSHFlexGrid) method...
 >
 --->
-<!---
+
 ## <a id="Sorted"></a>Sorted ##
 > ### Data Type ###
 > -
 >
 > The Sorted Property method...
 >
---->
+
 <!---
 ## <a id="Sorted Property (ListView Control)"></a>Sorted Property (ListView Control) ##
 > ### Data Type ###
@@ -10051,14 +10034,14 @@ Text1.Text = "Hello World"
 > The StrikeThrough Property method...
 >
 --->
-<!---
+
 ## <a id="Style"></a>Style ##
 > ### Data Type ###
 > -
 >
 > The Style Property method...
 >
---->
+
 <!---
 ## <a id="Style Property (Band Object)"></a>Style Property (Band Object) ##
 > ### Data Type ###
@@ -11463,30 +11446,14 @@ Text1.Text = "Hello World"
 > The WhatsThisHelpID Property method...
 >
 --->
-<!---
-## <a id="Width"></a>Width ##
+
+## <a id="wheelscrollevent"></a>WheelScrollEvent ##
 > ### Data Type ###
 > -
 >
-> The Width Property method...
+> The WheelScrollEvent Property...
 >
---->
-<!---
-## <a id="Width Property (MSChart)"></a>Width Property (MSChart) ##
-> ### Data Type ###
-> -
->
-> The Width Property (MSChart) method...
->
---->
-<!---
-## <a id="Width Property (Panel Object)"></a>Width Property (Panel Object) ##
-> ### Data Type ###
-> -
->
-> The Width Property (Panel Object) method...
->
---->
+
 <!---
 ## <a id="WidthToHeightRatio"></a>WidthToHeightRatio ##
 > ### Data Type ###
