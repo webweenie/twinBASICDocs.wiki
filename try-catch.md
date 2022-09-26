@@ -5,9 +5,9 @@ BASIC doesn't support the Try-Catch method of error handling found in some of th
 - provide for the ability to clean things up prior to exiting the procedure.
 When implementing this method, you won't write any subroutines, except for your event handlers. Everything you would normally write as a subroutine will be written as a function that will return True if everything was successful and False if it wasn't.
 
-Below is an explanation for each line of code in the code block you will find lower on the page.
+Below is an explanation for each line of code in the code block you will find lower on the page. To get started, create a new Standard EXE project and paste the second block of code below into it.
 
-1. make sure your form is named "form".
+1. make sure your form is named "form" so this form.load event will be raised..
 1. just as part of our example, we will create a variable to hold the results from our function.
 1. then we will show a message box that will display True if the function completed successfully, or False if it failed.
 1. of course we need to end the subroutine.
@@ -35,6 +35,7 @@ Below is an explanation for each line of code in the code block you will find lo
 1. return the correct boolean value
 1. end the function
 
+### Code with line numbers ###
 ```vb
 01    Private Sub Form_Load() Handles Form.Load
 02        Dim fWasItAnError As Boolean = ErrorHandlingTest()
@@ -64,7 +65,38 @@ Below is an explanation for each line of code in the code block you will find lo
 26        Return e.Number > 0
 27    End Function
 ```
+### Code without line numbers that can be pasted into a new, empty project
+### Code with line numbers ###
+```vb
+    Private Sub Form_Load() Handles Form.Load
+        Dim fWasItAnError As Boolean = ErrorHandlingTest()
+        MsgBox(fWasItAnError)
+    End Sub
 
+    Function ErrorHandlingTest() As Boolean
+        Dim iArray(4) As Long
+        Dim i As Long
+        Dim iResult As Long
+        Dim iMax As Long = UBound(iArray) + 1
+
+    try:
+    On Error GoTo catch
+        For i = 1 To iMax
+            iResult = iResult + i
+            iArray(i) = iResult
+        Next i
+    GoTo finally
+    catch:
+        Dim e As ErrObject
+        e.Description = Err.Description
+        e.Number = Err.Number
+        MsgBox("got here with error " & e.Description)
+    finally:
+        MsgBox("got here too")
+        Return e.Number > 0
+    End Function
+```
+### Clean version to use as a template ###
 Below is a clean version of the code you can copy and paste into your project. The line numbers are excluded, as is all of the testing code.
 ```vb
 Function functionTemplate() as Boolean
