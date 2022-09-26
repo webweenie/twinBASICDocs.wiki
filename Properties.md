@@ -1154,14 +1154,14 @@ Dim strMyText as String = Text1.text
 > The BorderColor Property method...
 >
 --->
-<!---
+
 ## <a id="BorderStyle"></a>BorderStyle ##
 > ### Data Type ###
 > -
 >
 > The BorderStyle Property method...
 >
---->
+
 <!---
 ## <a id="BorderStyle Property (ActiveX Controls)"></a>BorderStyle Property (ActiveX Controls) ##
 > ### Data Type ###
@@ -10402,14 +10402,14 @@ Text1.Text = "Hello World"
 > The TemplatePath Property method...
 >
 --->
-<!---
+
 ## <a id="Text"></a>Text ##
 > ### Data Type ###
 > -
 >
 > The Text Property method...
 >
---->
+
 <!---
 ## <a id="Text Property (ActiveX Controls)"></a>Text Property (ActiveX Controls) ##
 > ### Data Type ###
