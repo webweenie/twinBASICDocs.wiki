@@ -494,7 +494,7 @@ Event procedures are special subroutines that objects call automatically when a 
 > The CallbackKeyDown Event method...
 >
 --->
-<!---
+
 ## <a id="Change"></a>Change ##
 > ### Inputs ###
 > -
@@ -503,7 +503,7 @@ Event procedures are special subroutines that objects call automatically when a 
 >
 > The Change Event method...
 >
---->
+
 <!---
 ## <a id="Change Event (ActiveX Controls)"></a>Change Event (ActiveX Controls) ##
 > ### Inputs ###
@@ -850,8 +850,18 @@ Event procedures are special subroutines that objects call automatically when a 
 > The DateClick Event method...
 >
 --->
-
+<!---
 ## <a id="datedblclick"></a>DateDblClick ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> the DateDblClick event 
+>
+--->
+
+## <a id="DblClick"></a>DblClick ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -866,16 +876,6 @@ Event procedures are special subroutines that objects call automatically when a 
 > Double-clicks on a ComboBox only raise the DblClick event if the ComboBox Style is set to vbComboSimple.
 >
 
-<!---
-## <a id="DblClick"></a>DblClick ##
-> ### Inputs ###
-> -
-> ### Outputs ###
-> -
->
-> The DblClick Event method...
->
---->
 <!---
 ## <a id="DblClick Event (ActiveX Controls)"></a>DblClick Event (ActiveX Controls) ##
 > ### Inputs ###
@@ -1116,7 +1116,7 @@ Event procedures are special subroutines that objects call automatically when a 
 > The DragOver Event method...
 >
 --->
-<!---
+
 ## <a id="DropDown"></a>DropDown ##
 > ### Inputs ###
 > -
@@ -1125,7 +1125,7 @@ Event procedures are special subroutines that objects call automatically when a 
 >
 > The DropDown Event method...
 >
---->
+
 <!---
 ## <a id="DropDown Event (DateTimePicker Control)"></a>DropDown Event (DateTimePicker Control) ##
 > ### Inputs ###
@@ -3093,6 +3093,16 @@ Event procedures are special subroutines that objects call automatically when a 
 > The PV Function method...
 >
 --->
+
+## <a id="Scroll"></a>Scroll ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The Scroll method...
+>
+
 <!---
 ## <a id="Terminate"></a>Terminate ##
 > ### Inputs ###
