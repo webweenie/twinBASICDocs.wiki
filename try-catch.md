@@ -3,7 +3,7 @@ BASIC doesn't support the Try-Catch method of error handling. However, imitating
 - make all of your procedures more consistent in how they handle errors
 - segregate the error handling into a single block of code
 - provide for the ability to clean things up prior to exiting the procedure.
-When implementing this method, you won't write any subroutines, except for your event handlers. Everything else will be a function that will return True if everything was successful and False if it wasn't.
+When implementing this method, you won't write any subroutines, except for your event handlers. Everything you would normally write as a subroutine will be written as a function that will return True if everything was successful and False if it wasn't.
 
 Below is an explanation for each line of code in the code block you will find lower on the page.
 
