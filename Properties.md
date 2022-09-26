@@ -5217,9 +5217,12 @@ Dim strMyText as String = Text1.text
 
 ## <a id="IntegralHeight"></a>IntegralHeight ##
 > ### Data Type ###
-> -
+> - [Boolean](types#boolean)
 >
-> The IntegralHeight Property method...
+> The IntegralHeight property determines if the height of the list should be autosized, based upon the number of data rows in the list. Setting the property to True tells the control to automatically resize if necessary. The control's size will be fixed if the property is set to False.
+>
+> **Note**: the IntegralHeight property is read-only during runtime. Use the property window on the form designer to set the property.
+>
 
 <!---
 ## <a id="IntegralHeight Property (DataRepeater Control)"></a>IntegralHeight Property (DataRepeater Control) ##
