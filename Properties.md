@@ -1157,19 +1157,15 @@ Dim strMyText as String = Text1.text
 
 ## <a id="BorderStyle"></a>BorderStyle ##
 > ### Data Type ###
-> -
+> - [ControlBorderStyleConstants](constants#ControlBorderStyleConstants)
 >
-> The BorderStyle Property method...
+> The BorderStyle property sets and gets the border style of the control.
+>
+> #### ComboBox ####
+>
+> The BorderStyle property is read-only at runtime and can only be set in the property window on the form designer tab.
 >
 
-<!---
-## <a id="BorderStyle Property (ActiveX Controls)"></a>BorderStyle Property (ActiveX Controls) ##
-> ### Data Type ###
-> -
->
-> The BorderStyle Property (ActiveX Controls) method...
->
---->
 <!---
 ## <a id="BorderWidth"></a>BorderWidth ##
 > ### Data Type ###
