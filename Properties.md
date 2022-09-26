@@ -222,7 +222,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="Alignment"></a>Alignment ##
 > ### Data Type ###
-> -[vbAlignment](constants#alignment)
+> - [vbAlignment](constants#alignment)
 >
 > #### CheckBox and RadioButton ####
 > Justifies the CheckBox or RadioButton to the right or left of the caption text. *Note: The CheckBox and RadioButton only support the values for Left and Right. Assigning a value of Center will cause the control to be set to Left justification.
