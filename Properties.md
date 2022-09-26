@@ -418,9 +418,8 @@ Dim strMyText as String = Text1.text
 > [Boolean](types#boolean)
 > ### Description ###
 > There are four anchor properties, Left, Top, Right, and Bottom. Anchors the object to one or more of the container boundaries. For example, anchoring an object to the bottom and right will cause the object to remain the same distance from the bottom and right of the container as the container is resized.
-> The following code will anchor an object named cmdOK to the bottom of the form:
-> ```vb
-> cmdOK.Anchors.Bottom = True
+> **Note:** The Anchors property must be set using the properties window on the form builder page. It is read-only in code at runtime.
+
 <!---
 ## <a id="AngleUnit Property"></a>AngleUnit Property ##
 > ### Data Type ###
