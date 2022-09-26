@@ -26,6 +26,10 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbTab = Chr(9) (Tab character)
 >
 
+## <a id="checkboxconstants"></a>CheckBoxConstant ##
+> - vbChecked = 1
+> - vbGrayed = 2
+> - vbUnchecked = 0
 
 ## <a id="color"></a>Color ##
 > ### Colors ###
