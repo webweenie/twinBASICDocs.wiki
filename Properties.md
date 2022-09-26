@@ -4186,14 +4186,14 @@ Dim strMyText as String = Text1.text
 > The FontCount Property method...
 >
 --->
-<!---
+
 ## <a id="FontName Property"></a>FontName Property ##
 > ### Data Type ###
-> -
+> - [String](types#string)
 >
-> The FontName Property method...
+> The FontName property can get or set the font for the text that displays in a control. If the font named in the FontName property does not exist on the user's computer, the default font will be used.
 >
---->
+
 <!---
 ## <a id="FontName Property (ActiveX Controls)"></a>FontName Property (ActiveX Controls) ##
 > ### Data Type ###
@@ -4210,14 +4210,14 @@ Dim strMyText as String = Text1.text
 > The Fonts Property method...
 >
 --->
-<!---
+
 ## <a id="FontSize Property"></a>FontSize Property ##
 > ### Data Type ###
-> -
+> -[Single]types#single
 >
-> The FontSize Property method...
+> The FontSize property sets and gets the size of the font for the text in the control, in points. 
 >
---->
+
 <!---
 ## <a id="FontSize Property (ActiveX Controls)"></a>FontSize Property (ActiveX Controls) ##
 > ### Data Type ###
