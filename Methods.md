@@ -289,7 +289,7 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > ### Outputs ###
 > None
 > 
-> The SetFocus method...
+> The SetFocus method causes the keyboard input to be directed at the control.
 >
 
 ## <a id="sortnowinternal"></a>SortNowInternal ##
