@@ -11043,22 +11043,28 @@ Text1.Text = "Hello World"
 > The UsesWindows Property (Multimedia MCI Control) method...
 >
 --->
-<!---
+
 ## <a id="Value Property"></a>Value Property ##
 > ### Data Type ###
-> -
+> - dependent on the control
 >
-> The Value Property method...
+> #### CheckBox ####
+> Data Type : [CheckBoxConstants]type#checkboxconstants
+> The Value property of the CheckBox sets and gets the check state of the control, i.e., Unchecked (default), Checked, or Grayed (dimmed).
 >
---->
-<!---
-## <a id="Value Property"></a>Value Property ##
-> ### Data Type ###
-> -
+> #### CommandButton ####
+> Data Type : [Boolean]type#boolean
+> The Value property of the CommandButton control gets and sets the state of the control, i.e., True indicates the button is chosen and False (default) indicates the button is not chosen. **Note**: setting the Value property to True in code will raise the button's Click event.
 >
-> The Value Property method...
+> #### ScrollBar ####
+> Data Type : [Long]type#long
+> The Value property of the HScrollBar and VScrollBar controls sets the position of the scrollbar. **Note**: Set the Max value to the maximum possible value first, then set the Value property. The scrollbar will display at a point along the bar that represents the percent Value is of Max.
 >
---->
+> #### OptionButton ####
+> Data Type : [Boolean]type#boolean
+> The Value property of the Option button gets and sets which option button within a group  is selected. True indicates the button is selected and False indicates the button is not selected.
+>
+
 <!---
 ## <a id="Value Property (ActiveX Controls)"></a>Value Property (ActiveX Controls) ##
 > ### Data Type ###
