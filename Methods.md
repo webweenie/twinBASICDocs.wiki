@@ -238,7 +238,13 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > ### Outputs ###
 > None
 > 
-> The Refresh method...
+> #### User Interface Controls ####
+>
+> The Refresh method causes the control to repaint itself on the screen. This is rarely needed as most controls repaint automatically.
+>
+> #### Data and Filesystem Controls ####
+>
+> Calling the Refresh method on data and filesystem controls will cause them to refresh their data. This might be necessary if the data or files could have changed.
 >
 
 ## <a id="removeitem"></a>RemoveItem ##
