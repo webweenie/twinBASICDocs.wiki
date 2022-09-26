@@ -118,7 +118,9 @@ Function functionTemplate() as Boolean
         e.Description = Err.Description
         e.Number = Err.Number
         'put your error handling code, including any cleanup needed to retry here.
-        'if you are going to retry, make sure 1) you don't let yourself get stuck in an infinite loop, and 2) you use the statement below to try again
+        'if you are going to retry, make sure
+             '1) you don't let yourself get stuck in an infinite loop, and 
+             '2) you use the GoTo Try statement below to try again
         'GoTo try
     finally: 
         Return e.Number = 0
