@@ -11049,19 +11049,19 @@ Text1.Text = "Hello World"
 > - dependent on the control
 >
 > #### CheckBox ####
-> Data Type : [CheckBoxConstants]type#checkboxconstants
+> Data Type: [CheckBoxConstants](type#checkboxconstants)
 > The Value property of the CheckBox sets and gets the check state of the control, i.e., Unchecked (default), Checked, or Grayed (dimmed).
 >
 > #### CommandButton ####
-> Data Type : [Boolean]type#boolean
+> Data Type: [Boolean](type#boolean)
 > The Value property of the CommandButton control gets and sets the state of the control, i.e., True indicates the button is chosen and False (default) indicates the button is not chosen. **Note**: setting the Value property to True in code will raise the button's Click event.
 >
 > #### ScrollBar ####
-> Data Type : [Long]type#long
+> Data Type: [Long](type#long)
 > The Value property of the HScrollBar and VScrollBar controls sets the position of the scrollbar. **Note**: Set the Max value to the maximum possible value first, then set the Value property. The scrollbar will display at a point along the bar that represents the percent Value is of Max.
 >
 > #### OptionButton ####
-> Data Type : [Boolean]type#boolean
+> Data Type: [Boolean](type#boolean)
 > The Value property of the Option button gets and sets which option button within a group  is selected. True indicates the button is selected and False indicates the button is not selected.
 >
 
