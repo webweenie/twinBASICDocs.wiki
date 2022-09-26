@@ -62,7 +62,7 @@ Below is an explanation for each line of code in the code block you will find lo
 23        MsgBox("got here with error " & e.Description)
 24    finally:
 25        MsgBox("got here too")
-26        Return e.Number > 0
+26        Return e.Number = 0
 27    End Function
 ```
 ### Code without line numbers that can be pasted into a new, empty project
@@ -92,7 +92,7 @@ Below is an explanation for each line of code in the code block you will find lo
         MsgBox("got here with error " & e.Description)
     finally:
         MsgBox("got here too")
-        Return e.Number > 0
+        Return e.Number = 0
     End Function
 ```
 ### Clean version to use as a template ###
@@ -107,7 +107,10 @@ Function functionTemplate() as Boolean
         Dim e As ErrObject
         e.Description = Err.Description
         e.Number = Err.Number
-    finally:
-        Return e.Number > 0
+        'put your error handling code, including any cleanup needed to retry here.
+        'if you are going to retry, make sure 1) you don't let yourself get stuck in an infinite loop, and 2) you end this section with
+        'GoTo try
+    finally: 
+        Return e.Number = 0
 End Function
 ```
