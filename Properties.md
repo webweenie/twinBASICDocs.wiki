@@ -4187,7 +4187,7 @@ Dim strMyText as String = Text1.text
 >
 --->
 
-## <a id="FontName Property"></a>FontName Property ##
+## <a id="FontName"></a>FontName ##
 > ### Data Type ###
 > - [String](types#string)
 >
@@ -4211,7 +4211,7 @@ Dim strMyText as String = Text1.text
 >
 --->
 
-## <a id="FontSize Property"></a>FontSize Property ##
+## <a id="FontSize"></a>FontSize ##
 > ### Data Type ###
 > -[Single]types#single
 >
