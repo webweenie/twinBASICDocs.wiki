@@ -11049,7 +11049,7 @@ Text1.Text = "Hello World"
 > - dependent on the control
 >
 > #### CheckBox ####
-> Data Type: [CheckBoxConstants](types#checkboxconstants)
+> Data Type: [CheckBoxConstants](constants#checkboxconstants)
 >
 > The Value property of the CheckBox sets and gets the check state of the control, i.e., Unchecked (default), Checked, or Grayed (dimmed).
 >
