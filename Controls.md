@@ -131,6 +131,7 @@ Controls are reusable components developers can use in their applications. Contr
 > 
 > ### Methods ###
 > - [AddItem](methods#additem)
+> - [Clear](methods#clear)
 > - [CreateBackBrush](methods#createbackbrush)
 > - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
 > - [CreateRootWindowElement](methods#createrootwindowelement)
