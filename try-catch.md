@@ -65,7 +65,7 @@ Below is an explanation for each line of code in the code block you will find lo
 26        Return e.Number = 0
 27    End Function
 ```
-### Code without line numbers that can be pasted into a new, empty project
+### Code without line numbers that can be pasted into a new, empty project for you to try ###
 ```vb
     Private Sub Form_Load() Handles Form.Load
         Dim fWasItAnError As Boolean = ErrorHandlingTest()
