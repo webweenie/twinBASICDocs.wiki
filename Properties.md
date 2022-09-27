@@ -210,7 +210,7 @@ Text1.Text = "Hello World"
 > #### ListBox ####
 > Data Type: [ListBoxConstants](constants#listboxconstants)
 > 
-> The listbox can be set to just show the text, like a standard listbox, or with a checkbox next to each item.
+> The ListBox can be set to just show the text, like a standard listbox, or with a checkbox next to each item.
 
 ## <a id="tabindex"></a>TabIndex ##
 > ### Data Type ###
@@ -235,10 +235,14 @@ Text1.Text = "Hello World"
 
 ## <a id="Text"></a>Text ##
 > ### Data Type ###
-> -
+> - [String](types#string)
 >
-> The Text Property method...
+> The Text property 
 >
+> #### CommandButton ####
+> When a ComboBox is set to style vbComboBoxDropdown or vbComboBoxSimple, the Text property gets and sets the text displayed in the textbox portion of the control. When the style is set to vbComboBoxDropdownList, the property is read-only at run-time and will return the text of the selected item.
+> #### TextBox ####
+> The Text property returns the text in the TextBox. The Text property is limited 20 2048 characters, unless the MultiLine property is set to True, in which case the maximum length is about 32K
 
 ## <a id="Value"></a>Value ##
 > ### Data Type ###
@@ -277,8 +281,6 @@ Text1.Text = "Hello World"
 > - [Double](types#double)
 > ### Description ###
 > Indicates whether the control will be drawn reflecting the current Windows OS theme.
-> 
-> __We probably need an image example on that one.__
 > 
 
 ## <a id="wheelscrollevent"></a>WheelScrollEvent ##
