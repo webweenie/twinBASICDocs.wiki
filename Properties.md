@@ -287,5 +287,5 @@ Text1.Text = "Hello World"
 > ### Data Type ###
 > - [Boolean](types#boolean)
 >
-> The WheelScrollEvent Property...
+> The WheelScrollEvent property determines if the control responds to the mouse-wheel being scrolled. 
 >
