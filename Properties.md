@@ -203,9 +203,12 @@ Text1.Text = "Hello World"
 > The Style property sets or gets a value that determines the behavior of the control and how it will display its data.
 >
 > #### ComboBox ####
-> [ComboBoxConstants](constants#comboboxconstants)
+> Data Type: [ComboBoxConstants](constants#comboboxconstants)
+>
+>
 > #### ListBox ####
-> [ListBoxConstants](constants#listboxconstants)
+> Data Type: [ListBoxConstants](constants#listboxconstants)
+> 
 > The listbox can be set to just show the text, like a standard listbox, or with a checkbox next to each item.
 
 ## <a id="tabindex"></a>TabIndex ##
