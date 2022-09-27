@@ -75,7 +75,7 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbWindowText = 0x80000008 (Color of text in a window)
 >
 
-## <a id="combotypeconstants"></a>ComboTypeConstants ##
+## <a id="comboboxconstants"></a>ComboBoxConstants ##
 > - vbComboBoxDropdown = 0 - displays the textbox area of the ComboBox, and allows the user to open the list as a dropdown. The dropdown list will display on top of controls below the ComboBox if necessary.
 > - vbComboBoxDropdownList = 2
 > - vbComboBoxSimple = 1 - displays the list on the screen. Size the box during form design to display the appropriate number of rows.
