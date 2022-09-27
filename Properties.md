@@ -205,6 +205,7 @@ Text1.Text = "Hello World"
 > #### ComboBox ####
 > Data Type: [ComboBoxConstants](constants#comboboxconstants)
 >
+> The ComboBox can be set to hide the dropdown until it is opened by the user, show the dropdown all of the time, or to only allow a selection from the list.
 >
 > #### ListBox ####
 > Data Type: [ListBoxConstants](constants#listboxconstants)
