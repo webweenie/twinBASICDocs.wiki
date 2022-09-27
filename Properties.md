@@ -133,13 +133,12 @@ Dim strMyText as String = Text1.text
 > **Note**: the IntegralHeight property is read-only during runtime. Use the property window on the form designer to set the property.
 >
 
-
-
-<!--- Need to figure out how to represent input parameters. --->
-
 ## <a id="ItemData"></a>ItemData ##
 > ### Data Type ###
 > - [Long](types#long)
+>
+> ### Parameters ###
+> - Index: [Long](types#long)
 >
 > The ItemData property holds extra data tied to the ListData. For example, if you want to populate a ComboBox with a list of people, you could save each person's identifying key in the ItemData. You can then access the person's key using the example code below.
 >
@@ -158,8 +157,10 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 ## <a id="List"></a>List ##
 > ### Data Type ###
 > - [String](type#string)
+> 
 > ### Parameters ###
-> - [Long](types#long)
+> - Index: [Long](types#long)
+>
 > 
 > The List property is the array of data that populates the control.
 >
@@ -168,7 +169,7 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 > ### Data Type ###
 > -
 >
-> The Locked Property method...
+> The Locked property sets or gets the edit status of the control. A locked control is visible, but cannot be edited through the user interface. **Note**: this is different than the disabled property which modifies how the contol looks, in addition to disabling it.
 >
 
 ## <a id="mousepointer"></a>MousePointer ##
@@ -192,15 +193,20 @@ Text1.Text = "Hello World"
 > ### Data Type ###
 > -
 >
-> The Sorted Property method...
->
+> The Sorted Property sets and gets a boolean value indicating whether the elements of a control are sorted alphabetically automatically.
+> **Note**: The Sorted property is read-only during run-time and can only be set on the properties window on the form designer.
 
 ## <a id="Style"></a>Style ##
 > ### Data Type ###
-> -
+> - dependent on the control
 >
-> The Style Property method...
+> The Style property sets or gets a value that determines the behavior of the control and how it will display its data.
 >
+> #### ComboBox ####
+> [ComboBoxConstants](constants#comboboxconstants)
+> #### ListBox ####
+> [ListBoxConstants](constants#listboxconstants)
+> The listbox can be set to just show the text, like a standard listbox, or with a checkbox next to each item.
 
 ## <a id="tabindex"></a>TabIndex ##
 > ### Data Type ###
