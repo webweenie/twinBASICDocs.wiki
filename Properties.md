@@ -5758,9 +5758,11 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 
 ## <a id="List"></a>List ##
 > ### Data Type ###
-> -
->
-> The List Property method...
+> - [String](type#string)
+> ### Parameters ###
+> - [Long](types#long)
+> 
+> The List property is the array of data that populates the control.
 >
 
 <!---
