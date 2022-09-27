@@ -75,6 +75,12 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbWindowText = 0x80000008 (Color of text in a window)
 >
 
+## <a id="combotypeconstants"></a>ComboTypeConstants ##
+> - vbComboBoxDropdown = 0 - displays the textbox area of the ComboBox, and allows the user to open the list as a dropdown. The dropdown list will display on top of controls below the ComboBox if necessary.
+> - vbComboBoxDropdownList = 2
+> - vbComboBoxSimple = 1 - displays the list on the screen. Size the box during form design to display the appropriate number of rows.
+>
+
 ## <a id="controltype"></a>ControlType ##
 > - vbListBoxCheckBox = 1
 > - vbListBoxStandard = 0
@@ -107,6 +113,15 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbShortDate = 2 (Display only the date using the short date format defined in the computer's regional settings.)
 > - vbLongTime = 3 (Display only the time using the long time format defined in the computer's regional settings.)
 > - vbShortTime = 4 (Display only the time using the short time format defined in the computer's regional settings.)
+>
+
+## <a id="dockmode"></a>DockMode ##
+> - vbDockBottom = 4
+> - vbDockFill = 5
+> - vbDockLeft = 1
+> - vbDockNone = 0
+> - vbDockRight = 3
+> - vbDockTop = 2
 >
 
 ## <a id="drawmode"></a>DrawMode ##
@@ -247,13 +262,9 @@ trueBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbShiftMask = 4
 >
 
-## <a id="dockmode"></a>DockMode ##
-> - vbDockBottom = 4
-> - vbDockFill = 5
-> - vbDockLeft = 1
-> - vbDockNone = 0
-> - vbDockRight = 3
-> - vbDockTop = 2
+## <a id="listboxconstants"></a>ListBoxConstants ##
+> - vbListBoxCheckbox = 1 - displays a checkbox next to each item and allows multiple items to be checked.
+> - vbListBoxStandard = 0 - displays a list of items. Multiple items can be selected if the MultiSelect property is set to True.
 >
 
 ## <a id="MousePointerConstants"></a>Mouse Pointer ##
