@@ -5373,12 +5373,13 @@ Dim strMyText as String = Text1.text
 > ### Data Type ###
 > -
 > ### Inputs ###
-> #### Get ####
-> - 
-> #### Set ####
+> - [Long](types#long)
 >
-> The ItemData Property method...
+> The ItemData property holds extra data tied to the ListData. For example, if you want to populate a ComboBox with a list of people, you could save each person's identifying key in the ItemData. You can then access the person's key using the example code below.
 >
+```vb
+Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
+```
 
 <!---
 ## <a id="Join"></a>Join ##
