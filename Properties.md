@@ -4209,19 +4209,11 @@ Dim strMyText as String = Text1.text
 
 ## <a id="FontSize"></a>FontSize ##
 > ### Data Type ###
-> - [Single]types#single
+> - [Single](types#single)
 >
 > The FontSize property sets and gets the size of the font for the text in the control, in points. 
 >
 
-<!---
-## <a id="FontSize Property (ActiveX Controls)"></a>FontSize Property (ActiveX Controls) ##
-> ### Data Type ###
-> -
->
-> The FontSize Property (ActiveX Controls) method...
->
---->
 <!---
 ## <a id="FontTransparent"></a>FontTransparent ##
 > ### Data Type ###
