@@ -23,7 +23,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="anchors"></a>Anchors ##
 > ### Data Type ###
-> [Boolean](types#boolean)
+> - [Boolean](types#boolean)
 > ### Description ###
 > There are four anchor properties, Left, Top, Right, and Bottom. Anchors the object to one or more of the container boundaries. For example, anchoring an object to the bottom and right will cause the object to remain the same distance from the bottom and right of the container as the container is resized.
 >
@@ -31,14 +31,14 @@ Dim strMyText as String = Text1.text
 
 ## <a id="appearance"></a>Appearance ##
 > ### Data Type ###
-> [AppearanceConstants](constants#appearance)
+> - [AppearanceConstants](constants#appearance)
 > ### Description ###
 > Gets and sets the appearance of the object. There are two possible values, vbAppear3d and vbAppearFlat.
 > 
 
 ## <a id="BackColor"></a><a id="ForeColor"></a>BackColor, ForeColor ##
 > ### Data Type ###
-> [Long](types#long)
+> - [Long](types#long)
 > ### Description ###
 > Gets and sets the backcolor or foreground color property. The background and foreground colors can be set in the form property window or at runtime by using the RGB function. For example, to set the background color of an object with the name "object", the following code could be used:
 > ```vb
@@ -68,21 +68,21 @@ Dim strMyText as String = Text1.text
 
 ## <a id="caption"></a>Caption ##
 > ### Data Type ###
-> [String](types#string)
+> - [String](types#string)
 > ### Description ###
 > Gets and sets the caption text. The caption is the text that is displayed on the control
 > 
 
 ## <a id="dock"></a>Dock ##
 > ### Data Type ###
-> [DockMode](constants#dockmode)
+> - [DockMode](constants#dockmode)
 > ### Description ###
 > Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container. There are six potential values for the Dock property: VBDockNone, VBDockLeft, VBDockTop, VBDockRight, VBDockBottom, and VBDockFill.
 > 
 
 ## <a id="enabled"></a>Enabled ##
 > ### Data Type ###
-> [Boolean](types#boolean)
+> - [Boolean](types#boolean)
 > ### Description ###
 > Gets and sets the Enabled property. The Enabled property enables or disables the object. Disabling the object keeps the object visible but disables it and usually turns it grey.
 > 
@@ -110,7 +110,7 @@ Dim strMyText as String = Text1.text
 
 ## <a id="height"></a><a id="width"></a>Height and Width ##
 > ### Data Type ###
-> [Double](types#double)
+> - [Double](types#double)
 > ### Description ###
 > Gets and sets the height or width, in pixels, of the object.
 > 
@@ -173,7 +173,7 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 
 ## <a id="mousepointer"></a>MousePointer ##
 > ### Data Type ###
-> [MousePointerConstants](constants#MousePointerConstants)
+> - [MousePointerConstants](constants#MousePointerConstants)
 > ### Description ###
 > MousePointerConstant property. Gets and sets the look of the mouse pointer when the mouse is over the object.
 > 
@@ -204,21 +204,21 @@ Text1.Text = "Hello World"
 
 ## <a id="tabindex"></a>TabIndex ##
 > ### Data Type ###
-> [Long](types#long)
+> - [Long](types#long)
 > ### Description ###
 > Gets or sets the order in which each object receives focus when the tab key is pressed. 
 > 
 
 ## <a id="tabstop"></a>TabStop ##
 > ### Data Type ###
-> [Boolean](types#boolean)
+> - [Boolean](types#boolean)
 > ### Description ###
 > Gets or sets the TabStop property, which causes the focus to stop on the control when the tab button is pressed and the object's TabIndex is the next in line. Setting this property to False will cause the object to be skipped when the tab key is pressed to move to the next object.
 > 
 
 ## <a id="tag"></a>Tag ##
 > ### Data Type ###
-> [String](types#string)
+> - [String](types#string)
 > ### Description ###
 > Gets or sets the tag property. The tag property can be used to store program specific data. It is not used by twinBASIC and is not visible to the end user.
 > 
@@ -257,14 +257,14 @@ Text1.Text = "Hello World"
 
 ## <a id="visible"></a>Visible ##
 > ### Data Type ###
-> [Boolean](types#boolean)
+> - [Boolean](types#boolean)
 > ### Description ###
 > Gets or sets the visible property. Setting the property to True will make the object appear on the screen. Setting it to false will force it to not be shown.
 > 
 
 ## <a id="visualstyles"></a>VisualStyles ##
 > ### Data Type ###
-> [Double](types#double)
+> - [Double](types#double)
 > ### Description ###
 > Indicates whether the control will be drawn reflecting the current Windows OS theme.
 > 
