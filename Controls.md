@@ -1,1485 +1,280 @@
-# twinBASIC Controls #
-Controls are reusable components developers can use in their applications. Controls are often visible on the application form and provide an interaction for the user. However, some controls, the timer control for instance, are not visible to the end user. Using controls can significantly reduce the effort required to build an application in twinBASIC.
+# twinBASIC Properties #
+A property is an attribute of an object. Objects, such as controls, can have any number of attributes which can be set by using the appropriate property. For example, the TextBox control has a Text property that allows the TextBox to be populated.
 
----
+Properties are accessed using dot notation, as shown in the example below, which sets the text property of the Text1 object to the string, Hello World!:
+```vb
+Text1.text = "Hello World!"
+```
 
-<!---
-## <a id="ado data control"></a>ADO Data Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> The ADO Data Control method...
->
---->
-<!---
-## <a id="animation control"></a>Animation Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Animation Control method...
->
---->
+Properties can also be used on the other side of the equal sign. For example, the contents of a TextBox can be loaded into a variable for further processing:
+```vb
+Dim strMyText as String = Text1.text
+```
 
-## CheckBox ##
-> ### Events ###
-> - [Click](events#click)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="Alignment"></a>Alignment ##
+> ### Data Type ###
+> - [vbAlignment](constants#alignment)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Alignment](properties#alignment)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Caption](properties#caption)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Value](properties#value)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
+> #### CheckBox and RadioButton ####
+> Justifies the part of the CheckBox or RadioButton the user interacts with to the right or left of the caption text. 
 >
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> **Note**: The CheckBox and RadioButton only support the values for Left and Right. Assigning a value of Center will cause the control to be set to Left justification.
 >
 
-## ComboBox ##
+## <a id="anchors"></a>Anchors ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> There are four anchor properties, Left, Top, Right, and Bottom. Anchors the object to one or more of the container boundaries. For example, anchoring an object to the bottom and right will cause the object to remain the same distance from the bottom and right of the container as the container is resized.
 >
-> ### Events ###
-> - [Change](events#change)
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [DropDown](events#dropdown)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [Scroll](events#scroll)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [IntegralHeight](properties#integralheight)
-> - [ItemData](properties#itemdata)
-> - [Left](properties#left)
-> - [List](properties#list)
-> - [Locked](properties#locked)
-> - [MousePointer](properties#mousepointer)
-> - [Sorted](properties#sorted)
-> - [Style](properties#style)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Text](properties#text)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [WheelScrollEvent](properties#wheelscrollevent)
-> - [Width](properties#width)
+> **Note:** The Anchors property must be set using the properties window on the form builder page. It is read-only in code at runtime.
+
+## <a id="appearance"></a>Appearance ##
+> ### Data Type ###
+> - [AppearanceConstants](constants#appearance)
+> ### Description ###
+> Gets and sets the appearance of the object. There are two possible values, vbAppear3d and vbAppearFlat.
 > 
-> ### Methods ###
-> - [AddItem](methods#additem)
-> - [Clear](methods#clear)
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [RemoveItem](methods#removeitem)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
->
 
-## CommandButton ##
-Command Buttons are often used to allow the user to start performing an action. For example, the ubiquitous OK button found in most desktop applications, is an example of a CommandButton. To change the text that appears on the button, set the Caption property. Clicking on a button will raise the Click event.
+## <a id="BackColor"></a><a id="ForeColor"></a>BackColor, ForeColor ##
+> ### Data Type ###
+> - [Long](types#long)
+> ### Description ###
+> Gets and sets the backcolor or foreground color property. The background and foreground colors can be set in the form property window or at runtime by using the RGB function. For example, to set the background color of an object with the name "object", the following code could be used:
+> ```vb
+> object.backgroundcolor = rgb(255,0,0) will set the background color to red.
+> ```
+> 
 
-> ### Events ###
-> - [Click](events#click)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="BorderStyle"></a>BorderStyle ##
+> ### Data Type ###
+> - [ControlBorderStyleConstants](constants#ControlBorderStyleConstants)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Caption](properties#caption)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
+> The BorderStyle property sets and gets the border style of the control.
 >
-> ### Methods ###
-> - [CreateBackbrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> #### ComboBox ####
 >
-
-
-<!---
-## <a id="commondialog control"></a>CommonDialog Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The CommonDialog Control method...
->
---->
-<!---
-## <a id="coolbar control"></a>Coolbar Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Coolbar Control method...
->
---->
-<!---
-## <a id="data control"></a>Data Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Data Control method...
->
---->
-<!---
-## <a id="datacombo control"></a>DataCombo Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DataCombo Control method...
->
---->
-<!---
-## <a id="datagrid control"></a>DataGrid Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DataGrid Control method...
->
---->
-<!---
-## <a id="datalist control"></a>DataList Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DataList Control method...
->
---->
-<!---
-## <a id="datarepeater control"></a>DataRepeater Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DataRepeater Control method...
->
---->
-<!---
-## <a id="datetimepicker control"></a>DateTimePicker Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DateTimePicker Control method...
->
---->
-<!---
-## <a id="dbcombo control"></a>DBCombo Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DBCombo Control method...
->
---->
-<!---
-## <a id="dblist control"></a>DBList Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The DBList Control method...
->
---->
-
-## DirListBox ##
-> ### Events ###
-> - 
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [AddItem](methods#additem)
-> - [Clear](methods#clear)
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [InitializeDefaultValue](initializedefaultvalue)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [RemoveItem](methods#removeitem)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
-> - [SyncDirs](methods#syncdirs)
-
-## DriveListBox ##
-> ### Events ###
-> - [Change](events#change)
-> - [DropDown](events#dropdown)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [Scroll](events#scroll)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [WheelScrollEvent](properties#wheelscrollevent)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [AddItem](methods#additem)
-> - [Clear](methods#clear)
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [InitializeDefaultValue](initializedefaultvalue)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [RemoveItem](methods#removeitem)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
-> - [SyncDrives](methods#syncdrives)
->
-
-## FileListBox ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
-> - [PathChange](events#pathchange)
-> - [PatternChange](events#patternchange)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [Archive](properties#archive)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Hidden](properties#hidden)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [MultiSelect](properties#multiselect)
-> - [Normal](properties#normal)
-> - [Pattern](properties#pattern)
-> - [ReadOnly](properties#readonly)
-> - [System](properties#system)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [AddItem](methods#additem)
-> - [Clear](methods#clear)
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [HandleAttributesChange](methods#handleattributeschange)
-> - [HandlePathChange](methods#handlepathchange)
-> - [HandlePatternChange](methods#handlepatternchange)
-> - [InitializeDefaultValue](initializedefaultvalue)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [RemoveItem](methods#removeitem)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
-> - [SyncFiles](methods#syncfiles)
+> The BorderStyle property is read-only at runtime and can only be set in the property window on the form designer tab.
 >
 
 <!---
-## <a id="flatscrollbar control"></a>FlatScrollBar Control ##
-> ### Events ###
+## <a id="BorderWidth"></a>BorderWidth ##
+> ### Data Type ###
 > -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The FlatScrollBar Control method...
+>
+> The BorderWidth Property method...
 >
 --->
 
-## Frame ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [Initialize](events#initialize)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="caption"></a>Caption ##
+> ### Data Type ###
+> - [String](types#string)
+> ### Description ###
+> Gets and sets the caption text. The caption is the text that is displayed on the control
+> 
+
+## <a id="dock"></a>Dock ##
+> ### Data Type ###
+> - [DockMode](constants#dockmode)
+> ### Description ###
+> Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container. There are six potential values for the Dock property: VBDockNone, VBDockLeft, VBDockTop, VBDockRight, VBDockBottom, and VBDockFill.
+> 
+
+## <a id="enabled"></a>Enabled ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> Gets and sets the Enabled property. The Enabled property enables or disables the object. Disabling the object keeps the object visible but disables it and usually turns it grey.
+> 
+
+## <a id="FontBold"></a><a id="FontItalic"></a><a id="FontStrikethru"></a><a id="FontUnderline"></a>FontBold, FontItalic, FontStrikethru, FontUnderline ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Caption](properties#caption)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> The FontBold, FontItalic, FontStrikethru, FontUnderline properties are all read/write at runtime and turn the various font effects on or off.
 >
 
-<!---
-## <a id="function control (data report designer)"></a>Function Control (Data Report Designer) ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Function Control (Data Report Designer) method...
+## <a id="FontName"></a>FontName ##
+> ### Data Type ###
+> - [String](types#string)
 >
---->
-<!---
-## <a id="hscrollbar"></a><a id="vscrollbar"></a>HScrollBar, VScrollBar Controls ##
-> ### Events ###
-> - [Change](events#change)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [Scroll](events#scroll)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [Height](properties#height)
-> - [LargeChange](properties#largechange)
-> - [Left](properties#left)
-> - [Max](properties#max)
-> - [Min](properties#min)
-> - [MousePointer](properties#mousepointer)
-> - [SmallChange](properties#smallchange)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Value](properties#value)
-> - [Visible](properties#visible)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
+> The FontName property can get or set the font for the text that displays in a control. If the font named in the FontName property does not exist on the user's computer, the default font will be used.
 >
 
-## Image ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [Initialize](events#initialize)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="FontSize"></a>FontSize ##
+> ### Data Type ###
+> - [Single](types#single)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [BorderStyle](properties#borderstyle)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [Picture](properties#picture)
-> - [Stretch](properties#stretch)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - 
+> The FontSize property sets and gets the size of the font for the text in the control, in points. 
 >
 
-<!---
-## <a id="image control (data report designer)"></a>Image Control (Data Report Designer) ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Image Control (Data Report Designer) method...
->
---->
-<!---
-## <a id="imagecombo control"></a>ImageCombo Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The ImageCombo Control method...
->
---->
-<!---
-## <a id="imagelist control"></a>ImageList Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The ImageList Control method...
->
---->
-## Label ##
-> ### Events ###
-> - [Change](events#change)
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [Initialize](events#initialize)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Alignment](properties#alignment)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [Caption](properties#caption)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [UseMnemonic](properties#usemnemonic)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
->
+## <a id="height"></a><a id="width"></a>Height and Width ##
+> ### Data Type ###
+> - [Double](types#double)
+> ### Description ###
+> Gets and sets the height or width, in pixels, of the object.
+> 
 
 <!---
-## <a id="label control (data report designer)"></a>Label Control (Data Report Designer) ##
-> ### Events ###
+## <a id="Index"></a>Index ##
+> ### Data Type ###
 > -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Label Control (Data Report Designer) method...
+>
+> The Index property...
 >
 --->
 
-## <a id="line"></a>Line ##
-> ### Events ###
-> - [Initialize](events#initialize)
+## <a id="IntegralHeight"></a>IntegralHeight ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [BorderColor](properties#bordercolor)
-> - [BorderStyle](properties#borderstyle)
-> - [BorderWidth](properties#borderwidth)
-> - [DrawMode](properties#drawmode)
-> - [Tag](properties#tag)
-> - [Visible](properties#visible)
-> - [X1](properties#x1)
-> - [X2](properties#x2)
-> - [Y1](properties#y1)
-> - [Y2](properties#y2)
+> The IntegralHeight property determines if the height of the list should be autosized, based upon the number of data rows in the list. Setting the property to True tells the control to automatically resize if necessary. The control's size will be fixed if the property is set to False.
 >
-> ### Methods ###
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [ScheduleCallback](methods#schedulecallback)
+> **Note**: the IntegralHeight property is read-only during runtime. Use the property window on the form designer to set the property.
 >
 
-## ListBox ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [ItemCheck](events#itemcheck)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
-> - [Scroll](events#scroll)
+## <a id="ItemData"></a>ItemData ##
+> ### Data Type ###
+> - [Long](types#long)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [BorderStyle](properties#borderstyle)
-> - [Columns](properties#columns)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [IntegralHeight](properties#integralheight)
-> - [ItemData](properties#itemdata)
-> - [Left](properties#left)
-> - [List](properties#list)
-> - [MaxCheckboxSize](properties#maxcheckboxsize)
-> - [MousePointer](properties#mousepointer)
-> - [MultiSelect](properties#multiselect)
-> - [Sorted](properties#sorted)
-> - [Style](properties#style)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [WheelScrollEvent](properties#wheelscrollevent)
-> - [Width](properties#width)
+> ### Parameters ###
+> Index: [Long](types#long)
 >
-> ### Methods ###
-> - [AddItem](methods#additem)
-> - [Clear](methods#clear)
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [RemoveItem](methods#removeitem)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> The ItemData property holds extra data tied to the ListData. For example, if you want to populate a ComboBox with a list of people, you could save each person's identifying key in the ItemData. You can then access the person's key using the example code below.
+>
+```vb
+Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
+```
 >
 
-<!---
-## <a id="listview control"></a>ListView Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The ListView Control method...
->
---->
-<!---
-## <a id="mapimessages control"></a>MAPIMessages Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MAPIMessages Control method...
->
---->
-<!---
-## <a id="mapisession control"></a>MAPISession Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MAPISession Control method...
->
---->
-<!---
-## <a id="masked edit control"></a>Masked Edit Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Masked Edit Control method...
->
---->
-<!---
-## <a id="menu control"></a>Menu Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Menu Control method...
->
---->
-<!---
-## <a id="microsoft internet transfer control"></a>Microsoft Internet Transfer Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Microsoft Internet Transfer Control method...
->
---->
-<!---
-## <a id="monthview control"></a>MonthView Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MonthView Control method...
->
---->
-<!---
-## <a id="mschart control"></a>MSChart Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MSChart Control method...
->
---->
-<!---
-## <a id="mscomm control"></a>MSComm Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MSComm Control method...
->
---->
-<!---
-## <a id="msflexgrid control"></a>MSFlexGrid Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MSFlexGrid Control method...
->
---->
-<!---
-## <a id="mshflexgrid control"></a>MSHFlexGrid Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The MSHFlexGrid Control method...
->
---->
-<!---
-## <a id="multimedia mci control"></a>Multimedia MCI Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Multimedia MCI Control method...
->
---->
-<!---
-## <a id="ole container control"></a>OLE Container Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The OLE Container Control method...
->
---->
+## <a id="left"></a><a id="top"></a>Left and Top ##
+> ### Data Type ###
+> Double
+> ### Description ###
+> Gets and sets the left or top position of the object, relative to the container, in pixels.
+> 
 
-## OptionButton ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="List"></a>List ##
+> ### Data Type ###
+> - [String](type#string)
+> 
+> ### Parameters ###
+> Index: [Long](types#long)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Alignment](properties#alignment)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Caption](properties#caption)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Value](properties#value)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> 
+> The List property is the array of data that populates the control.
 >
 
-## PictureBox ##
-> ### Events ###
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [Initialize](events#initialize)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
-> - [Paint](events#paint)
-> - [Resize](events#resize)
+## <a id="Locked"></a>Locked ##
+> ### Data Type ###
+> -
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [AutoRedraw](properties#autoredraw)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [ClipControls](properties#clipcontrols)
-> - [Dock](properties#dock)
-> - [DrawMode](properties#drawmode)
-> - [DrawStyle](properties#drawstyle)
-> - [DrawWidth](properties#drawwidth)
-> - [Enabled](properties#enabled)
-> - [FillColor](properties#fillcolor)
-> - [FillStyle](properties#fillstyle)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontTransparent](properties#fonttransparent)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [HasDC](properties#hasdc)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MousePointer](properties#mousepointer)
-> - [Picture](properties#picture)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [ChangeHDC](methods#changehdc)
-> - [Circle](methods#circle)
-> - [ClearLog](methods#clearlog)
-> - [Cls](methods#cls)
-> - [CopyBufferToDC](methods#copybuffertodc)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [GetLastLog](methods#getlastlog)
-> - [InternalRaiseResize](methods#internalraiseresize)
-> - [Line](methods#line)
-> - [Move](methods#move)
-> - [OnPaint](methods#onpaint)
-> - [PaintPicture](methods#paintpicture)
-> - [PSet](methods#pset)
-> - [Refresh](methods#refresh)
-> - [Scale](methods#scale)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [TextHeight](methods#textheight)
-> - [TextWidth](methods#textwidth)
+> The Locked Property method...
 >
 
-<!---
-## <a id="pictureclip control"></a>PictureClip Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The PictureClip Control method...
->
---->
+## <a id="mousepointer"></a>MousePointer ##
+> ### Data Type ###
+> - [MousePointerConstants](constants#MousePointerConstants)
+> ### Description ###
+> MousePointerConstant property. Gets and sets the look of the mouse pointer when the mouse is over the object.
+> 
 
-## ProgressBar ##
-> ### Events ###
-> - [Change](events#change)
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [Initialize](events#initialize)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
+## <a id="Name"></a>Name ##
+> ### Data Type ###
+> - [String](types#string)
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [MarqueeAnimation](properties#marqueeanimation)
-> - [MarqueeSpeed](properties#marqueespeed)
-> - [Max](properties#max)
-> - [Min](properties#min)
-> - [MousePointer](properties#mousepointer)
-> - [Orientation](properties#orientation)
-> - [Scrolling](properties#scrolling)
-> - [SmoothReverse](properties#smoothreverse)
-> - [State](properties#state)
-> - [Step](properties#step)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Value](properties#value)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [StepIt](methods#stepit)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> The Name property is a unique name that identifies the object to the owner of the object. Names for Forms must be unique across the entire application. Names for controls must be unique within the form (class). The name is used to an object when invoking methods and properties, as shown in the code below in which the Text property for an object named "Text1" is being set to the string, "Hello World".
+```vb
+Text1.Text = "Hello World"
+```
 >
 
-<!---
-## <a id="remotedata control"></a>RemoteData Control ##
-> ### Events ###
+## <a id="Sorted"></a>Sorted ##
+> ### Data Type ###
 > -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The RemoteData Control method...
 >
---->
-<!---
-## <a id="richtextbox control"></a>RichTextBox Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The RichTextBox Control method...
->
---->
-
-## Shape ##
-> ### Events ###
-> - [Initialize](events#initialize)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [BackColor](properties#backcolor)
-> - [BackStyle](properties#backstyle)
-> - [BorderColor](properties#bordercolor)
-> - [BorderStyle](properties#borderstyle)
-> - [BorderWidth](properties#borderwidth)
-> - [Dock](properties#dock)
-> - [DrawMode](properties#drawmode)
-> - [FillColor](properties#fillcolor)
-> - [FillStyle](properties#fillstyle)
-> - [Height](properties#height)
-> - [Left](properties#left)
-> - [RoundedCornerSize](properties#roundedcornersize)
-> - [Shape](properties#shape)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [VariationA](properties#variationa)
-> - [VariationB](properties#variationb)
-> - [VariationC](properties#variationc)
-> - [Visible](properties#visible)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [Move](methods#move)
-> - [ScheduleCallback](methods#schedulecallback)
+> The Sorted Property method...
 >
 
-<!---
-## <a id="shape control (data report designer)"></a>Shape Control (Data Report Designer) ##
-> ### Events ###
+## <a id="Style"></a>Style ##
+> ### Data Type ###
 > -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Shape Control (Data Report Designer) method...
 >
---->
-<!---
-## <a id="slider control"></a>Slider Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Slider Control method...
->
---->
-<!---
-## <a id="sstab control"></a>SSTab Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The SSTab Control method...
->
---->
-<!---
-## <a id="statusbar control"></a>StatusBar Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The StatusBar Control method...
->
---->
-<!---
-## <a id="sysinfo control"></a>SysInfo Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The SysInfo Control method...
->
---->
-<!---
-## <a id="tabstrip control"></a>TabStrip Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The TabStrip Control method...
->
---->
-
-## TextBox ##
->
-> ### Events ###
-> - [Change](events#change)
-> - [Click](events#click)
-> - [DblClick](events#dblclick)
-> - [GotFocus](events#gotfocus)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [LostFocus](events#lostfocus)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
->
-> ### Properties ###
-> - [Name](properties#name)
-> - [Anchors](properties#anchors)
-> - [Appearance](properties#appearance)
-> - [BackColor](properties#backcolor)
-> - [BorderStyle](properties#borderstyle)
-> - [Dock](properties#dock)
-> - [Enabled](properties#enabled)
-> - [FontBold](properties#fontbold)
-> - [FontItalic](properties#fontitalic)
-> - [FontName](properties#fontname)
-> - [FontSize](properties#fontsize)
-> - [FontStrikeThru](properties#fontstrikethru)
-> - [FontUnderline](properties#fontunderline)
-> - [ForeColor](properties#forecolor)
-> - [Height](properties#height)
-> - [HideSelection](properties#hideselection)
-> - [Left](properties#left)
-> - [Locked](properties#locked)
-> - [MaxLength](properties#maxlength)
-> - [MousePointer](properties#mousepointer)
-> - [Multiline](properties#multiline)
-> - [PasswordChar](properties#passwordchar)
-> - [ScrollBars](properties#scrollbars)
-> - [TabIndex](properties#tabindex)
-> - [TabStop](properties#tabstop)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Visible](properties#visible)
-> - [VisualStyles](properties#visualstyles)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateBackBrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SetFocus](methods#setfocus)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> The Style Property method...
 >
 
-<!---
-## <a id="textbox control (data report designer)"></a>TextBox Control (Data Report Designer) ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The TextBox Control (Data Report Designer) method...
->
---->
+## <a id="tabindex"></a>TabIndex ##
+> ### Data Type ###
+> - [Long](types#long)
+> ### Description ###
+> Gets or sets the order in which each object receives focus when the tab key is pressed. 
+> 
 
-## Timer ##
-> ### Events ###
-> - [Timer](events#timer)
+## <a id="tabstop"></a>TabStop ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> Gets or sets the TabStop property, which causes the focus to stop on the control when the tab button is pressed and the object's TabIndex is the next in line. Setting this property to False will cause the object to be skipped when the tab key is pressed to move to the next object.
+> 
+
+## <a id="tag"></a>Tag ##
+> ### Data Type ###
+> - [String](types#string)
+> ### Description ###
+> Gets or sets the tag property. The tag property can be used to store program specific data. It is not used by twinBASIC and is not visible to the end user.
+> 
+
+## <a id="Text"></a>Text ##
+> ### Data Type ###
+> -
 >
-> ### Properties ###
-> - [Name](properties#name)
-> - [Enabled](properties#enabled)
-> - [Height](properties#height)
-> - [Interval](properties#interval)
-> - [Left](properties#left)
-> - [Tag](properties#tag)
-> - [Top](properties#top)
-> - [Width](properties#width)
->
-> ### Methods ###
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [Initalize](methods#initalize)
-> - [Move](methods#move)
-> - [ScheduleCallback](methods#schedulecallback)
+> The Text Property method...
 >
 
-<!---
-## <a id="toolbar control"></a>Toolbar Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Toolbar Control method...
+## <a id="Value"></a>Value ##
+> ### Data Type ###
+> - dependent on the control
 >
---->
-
-## TreeView ##
-> ### Events ###
-> - [AfterLabelEdit](events#afterlabeledit)
-> - [BeforeCollapse](events#beforecollapse)
-> - [BeforeExpand](events#beforeexpand)
-> - [BeforeLabelEdit](events#beforelabeledit)
-> - [Click](events#click)
-> - [Collapse](events#collapse)
-> - [DblClick](events#dblclick)
-> - [Expand](events#expand)
-> - [Initialize](events#initialize)
-> - [KeyDown](events#keydown)
-> - [KeyPress](events#keypress)
-> - [KeyUp](events#keyup)
-> - [MouseDown](events#mousedown)
-> - [MouseMove](events#mousemove)
-> - [MouseUp](events#mouseup)
-> - [NodeCheck](events#nodecheck)
-> - [NodeClick](events#nodeclick)
-> - [NodeSelect](events#nodeselect)
+> #### CheckBox ####
+> Data Type: [CheckBoxConstants](constants#checkboxconstants)
 >
-> ### Properties ###
-> - 
+> The Value property of the CheckBox sets and gets the check state of the control, i.e., Unchecked (default), Checked, or Grayed (dimmed).
 >
-> ### Methods ###
-> - [CreateBackbrush](methods#createbackbrush)
-> - [CreateDeferredDispatchWrapper](methods#createdeferreddispatchwrapper)
-> - [CreateRootWindowElement](methods#createrootwindowelement)
-> - [GetFontMetrics](methods#getfontmetrics)
-> - [GetNodeFromHandle](methods#)
-> - [GetObjPtrFromHandle](methods#)
-> - [GetVisibleCount](methods#)
-> - [HitTest](methods#)
-> - [Move](methods#move)
-> - [Refresh](methods#refresh)
-> - [ScheduleCallback](methods#schedulecallback)
-> - [SelectedItem](methods#selecteditem)
-> - [SetFocus](methods#setfocus)
-> - [SortNowInternal](methods#sortnowinternal)
-> - [StartLabelEdit](methods#startlabeledit)
-> - [SubClassWindowElement](methods#subclasswindowelement)
+> #### CommandButton ####
+> Data Type: [Boolean](types#boolean)
+>
+> The Value property of the CommandButton control gets and sets the state of the control, i.e., True indicates the button is chosen and False (default) indicates the button is not chosen. **Note**: setting the Value property to True in code will raise the button's Click event.
+>
+> #### ScrollBar ####
+> Data Type: [Long](types#long)
+>
+> The Value property of the HScrollBar and VScrollBar controls sets the position of the scrollbar. **Note**: Set the Max value to the maximum possible value first, then set the Value property. The scrollbar will display at a point along the bar that represents the percent Value is of Max.
+>
+> #### OptionButton ####
+> Data Type: [Boolean](types#boolean)
+>
+> The Value property of the Option button gets and sets which option button within a group  is selected. True indicates the button is selected and False indicates the button is not selected.
 >
 
-<!---
-## <a id="updown control"></a>UpDown Control ##
-> ### Events ###
+## <a id="visible"></a>Visible ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> Gets or sets the visible property. Setting the property to True will make the object appear on the screen. Setting it to false will force it to not be shown.
+> 
+
+## <a id="visualstyles"></a>VisualStyles ##
+> ### Data Type ###
+> - [Double](types#double)
+> ### Description ###
+> Indicates whether the control will be drawn reflecting the current Windows OS theme.
+> 
+> __We probably need an image example on that one.__
+> 
+
+## <a id="wheelscrollevent"></a>WheelScrollEvent ##
+> ### Data Type ###
 > -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The UpDown Control method...
 >
---->
-<!---
-## <a id="winsock control"></a>Winsock Control ##
-> ### Events ###
-> -
-> ### Properties ###
-> -
-> ### Methods ###
-> - 
-> -
-> The Winsock Control method...
+> The WheelScrollEvent Property...
 >
---->
