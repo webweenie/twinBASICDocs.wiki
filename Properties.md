@@ -285,7 +285,7 @@ Text1.Text = "Hello World"
 
 ## <a id="wheelscrollevent"></a>WheelScrollEvent ##
 > ### Data Type ###
-> -
+> - [Boolean](types#boolean)
 >
 > The WheelScrollEvent Property...
 >
