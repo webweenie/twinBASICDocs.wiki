@@ -83,6 +83,24 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > The CreateRootWindowElement method...
 > 
 
+## <a id="drag"></a>Drag ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The Drag method...
+>
+
+## <a id="endmousecapture"></a>EndMouseCapture ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The EndMouseCapture method...
+>
+
 ## <a id="getfontmetrics"></a>GetFontMetrics ##
 > ### Inputs ###
 > None
@@ -174,6 +192,15 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > The Initialize method...
 >
 
+## <a id="isinrect"></a>IsInRect ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The IsInRect method...
+>
+
 ## <a id="internalraiseresize"></a>InternalRaiseResize ##
 > ### Inputs ###
 > -
@@ -205,6 +232,15 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > 
 > **Note**: Left is a required parameter. The remaining parameters are optional.
 
+## <a id="oledrag"></a>OLEDrag ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLEDrag method...
+>
+
 ## <a id="paintpicture"></a>PaintPicture ##
 > ### Inputs ###
 > -
@@ -212,15 +248,6 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > -
 >
 > The PaintPicture method...
->
-
-## <a id="onpaint"></a>OnPaint ##
-> ### Inputs ###
-> -
-> ### Outputs ###
-> -
->
-> The OnPaint method...
 >
 
 ## <a id="PSet Method"></a>PSet Method ##
@@ -290,6 +317,15 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > None
 > 
 > The SetFocus method causes the keyboard input to be directed at the control.
+>
+
+## <a id="showwhatsthis"></a>ShowWhatsThis ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The ShowWhatsThis method...
 >
 
 ## <a id="sortnowinternal"></a>SortNowInternal ##
@@ -371,4 +407,13 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > -
 >
 > The TextWidth Method method...
+>
+
+## <a id="zorder"></a>ZOrder ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The ZOrder method...
 >
