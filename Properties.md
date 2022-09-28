@@ -57,14 +57,19 @@ Dim strMyText as String = Text1.text
 > The BorderStyle property is read-only at runtime and can only be set in the property window on the form designer tab.
 >
 
-<!---
 ## <a id="BorderWidth"></a>BorderWidth ##
 > ### Data Type ###
 > -
 >
-> The BorderWidth Property method...
+> The BorderWidth Property...
 >
---->
+
+## <a id="cancel"></a>Cancel ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+>
+> The Cancel property
+>
 
 ## <a id="caption"></a>Caption ##
 > ### Data Type ###
@@ -73,11 +78,53 @@ Dim strMyText as String = Text1.text
 > Gets and sets the caption text. The caption is the text that is displayed on the control
 > 
 
+## <a id="causesvalidation"></a>CausesValidation ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="default"></a>Default ##
+> ### Data Type ###
+> - [Boolean](types#boolean)
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="disabledPicture"></a>DisabledPicture ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
 ## <a id="dock"></a>Dock ##
 > ### Data Type ###
 > - [DockMode](constants#dockmode)
 > ### Description ###
 > Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container. There are six potential values for the Dock property: VBDockNone, VBDockLeft, VBDockTop, VBDockRight, VBDockBottom, and VBDockFill.
+> 
+
+## <a id="downPicture"></a>DownPicture ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="dragIcon"></a>DragIcon ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="dragMode"></a>DragMode ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
 > 
 
 ## <a id="enabled"></a>Enabled ##
@@ -94,14 +141,14 @@ Dim strMyText as String = Text1.text
 > The FontBold, FontItalic, FontStrikethru, FontUnderline properties are all read/write at runtime and turn the various font effects on or off.
 >
 
-## <a id="FontName"></a>FontName ##
+## <a id=fontname"></a>FontName ##
 > ### Data Type ###
 > - [String](types#string)
 >
 > The FontName property can get or set the font for the text that displays in a control. If the font named in the FontName property does not exist on the user's computer, the default font will be used.
 >
 
-## <a id="FontSize"></a>FontSize ##
+## <a id="fontsize"></a>FontSize ##
 > ### Data Type ###
 > - [Single](types#single)
 >
@@ -115,14 +162,12 @@ Dim strMyText as String = Text1.text
 > Gets and sets the height or width, in pixels, of the object.
 > 
 
-<!---
 ## <a id="Index"></a>Index ##
 > ### Data Type ###
 > -
 >
 > The Index property...
 >
---->
 
 ## <a id="IntegralHeight"></a>IntegralHeight ##
 > ### Data Type ###
@@ -172,6 +217,20 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 > The Locked property sets or gets the edit status of the control. A locked control is visible, but cannot be edited through the user interface. **Note**: this is different than the disabled property which modifies how the contol looks, in addition to disabling it.
 >
 
+## <a id="maskcolor"></a>MaskColor ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="maskicon"></a>MaskIcon ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
 ## <a id="mousepointer"></a>MousePointer ##
 > ### Data Type ###
 > - [MousePointerConstants](constants#MousePointerConstants)
@@ -188,6 +247,27 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 Text1.Text = "Hello World"
 ```
 >
+
+## <a id="oledropmode"></a>OLEDropMode ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="picture"></a>Picture ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="righttoleft"></a>RightToLeft ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
 
 ## <a id="Sorted"></a>Sorted ##
 > ### Data Type ###
@@ -269,6 +349,20 @@ Text1.Text = "Hello World"
 > The Value property of the Option button gets and sets which option button within a group  is selected. True indicates the button is selected and False indicates the button is not selected.
 >
 
+## <a id="tooltiptext"></a>ToolTipText ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
+## <a id="usemaskcolor"></a>UseMaskColor ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
+> 
+
 ## <a id="visible"></a>Visible ##
 > ### Data Type ###
 > - [Boolean](types#boolean)
@@ -281,6 +375,13 @@ Text1.Text = "Hello World"
 > - [Double](types#double)
 > ### Description ###
 > Indicates whether the control will be drawn reflecting the current Windows OS theme.
+> 
+
+## <a id="whatsthishelpid"></a>WhatsThisHelpID ##
+> ### Data Type ###
+> - 
+> ### Description ###
+> Gets and sets the...
 > 
 
 ## <a id="wheelscrollevent"></a>WheelScrollEvent ##
