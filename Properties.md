@@ -11,7 +11,7 @@ Properties can also be used on the other side of the equal sign. For example, th
 Dim strMyText as String = Text1.text
 ```
 
-## <a id="Alignment"></a>Alignment ##
+## <a id="alignment"></a>Alignment ##
 > ### Data Type ###
 > - [vbAlignment](constants#alignment)
 >
@@ -48,14 +48,15 @@ Dim strMyText as String = Text1.text
 
 ## <a id="BorderStyle"></a>BorderStyle ##
 > ### Data Type ###
-> - [ControlBorderStyleConstants](constants#ControlBorderStyleConstants)
+> - dependent on the control
 >
 > The BorderStyle property sets and gets the border style of the control.
 >
-> #### ComboBox ####
->
+> #### ComboBox, Label, PictureBox, TextBox, OLE, Frame, FileBox, DirectoryBox, and TreeView ####
+> - [controlborderstyleconstants](constants#ControlBorderStyleConstants)
 > The BorderStyle property is read-only at runtime and can only be set in the property window on the form designer tab.
->
+> #### Line and Shape ####
+> - [borderstyleconstants](constants#borderstyleconstants)
 
 ## <a id="BorderWidth"></a>BorderWidth ##
 > ### Data Type ###
@@ -127,6 +128,13 @@ Dim strMyText as String = Text1.text
 > Gets and sets the...
 > 
 
+## <a id="drawMode"></a>DrawMode ##
+> ### Data Type ###
+> - [DrawModeConstants=(constants#drawmodeconstants)
+> ### Description ###
+> Gets and sets the draw mode of a graphical object that determines the appearance of a shape or line object or another control when the graphics method is applied to it. Setting this property (and applying the graphics method, if applicable) will cause trueBASIC to analyze every pixel in the object and perform a bitwise operation against it, as defined by the property. For example, selecting vbMergePen (15) will merge the color of each pixel with the color defined by the ForeColor property. If the ForeColor is red (rgb(255,0,0)) each pixel in the control will become more red than it was prior to the operation. Because the operation is acted upon the pixel colors in the control at runtime, some of the DrawModeConstants are unpredictable unless the graphical state of the control is fixed at design-time.
+> 
+
 ## <a id="enabled"></a>Enabled ##
 > ### Data Type ###
 > - [Boolean](types#boolean)
@@ -173,7 +181,7 @@ Dim strMyText as String = Text1.text
 > ### Data Type ###
 > - [Boolean](types#boolean)
 >
-> The IntegralHeight property determines if the height of the list should be autosized, based upon the number of data rows in the list. Setting the property to True tells the control to automatically resize if necessary. The control's size will be fixed if the property is set to False.
+> The IntegralHeight property determines if the height of the object should be autosized, based upon the number of data rows in the list. Setting the property to True tells the control to automatically resize if necessary. The control's size will be fixed if the property is set to False.
 >
 > **Note**: the IntegralHeight property is read-only during runtime. Use the property window on the form designer to set the property.
 >
@@ -194,7 +202,7 @@ Dim SelectedKey As Long = Combo1.ItemData(Combo1.ListIndex)
 
 ## <a id="left"></a><a id="top"></a>Left and Top ##
 > ### Data Type ###
-> Double
+> [Double](types#double)
 > ### Description ###
 > Gets and sets the left or top position of the object, relative to the container, in pixels.
 > 
@@ -286,6 +294,11 @@ Text1.Text = "Hello World"
 > Data Type: [ComboBoxConstants](constants#comboboxconstants)
 >
 > The ComboBox can be set to hide the dropdown until it is opened by the user, show the dropdown all of the time, or to only allow a selection from the list.
+>
+> #### CommandButton ####
+> Data Type: [ButtonConstants](constants#buttonconstants)
+> 
+> The CommandButton can be set to act like a standard CommandButton, or as a toggle.
 >
 > #### ListBox ####
 > Data Type: [ListBoxConstants](constants#listboxconstants)
