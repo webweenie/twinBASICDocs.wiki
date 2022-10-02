@@ -284,23 +284,23 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 >
 
 ## <a id="MousePointerConstants"></a>Mouse Pointer ##
-> - vbArrow = 1 - Normal arrow
-> - vbArrowHourglass = 13 - Arrow with hourglass
-> - vbArrowQuestion = 14 - Arrow with question mark
-> - vbCrosshair = 2 - Cross
+> - vbArrow = 1 - Normal arrow as defined by the operating system
+> - vbArrowHourglass = 13 - Arrow with hourglass (the operating sytem default arrow and hourglass together.)
+> - vbArrowQuestion = 14 - Arrow with question mark (the default arrow with a question mark next to it.)
+> - vbCrosshair = 2 - Cross (a large plus sign)
 > - vbCustom = 99 - Custom icon specified by the MouseIcon property
 > - vbDefault = 0 - The operating decides what mouse pointer to use.
-> - vbHourglass = 11 - Hourglass
-> - vbIbeam = 3 - I-beam
-> - vbIconPointer = 4 - Icon
-> - vbNoDrop = 12 - No drop
-> - vbSizeAll = 15 - Size all
-> - vbSizeNESW = 6 - Size NE, SW
-> - vbSizeNS = 7 - Size N, S
-> - vbSizeNWSE = 8 - Size NW, SE
-> - vbSizePointer = 5 - Size
-> - vbSizeWE = 9 - Size W, E
-> - vbUpArrow = 10 - Up arrow
+> - vbHourglass = 11 - Hourglass (the operating system hourglass)
+> - vbIbeam = 3 - I-beam (text selection I-beam)
+> - vbIconPointer = 4 - Icon (small square within another square)
+> - vbNoDrop = 12 - No drop (the operating system no-drop mouse pointer.)
+> - vbSizeAll = 15 - Size all (a cross, with arrows pointing up and down, and left and right.)
+> - vbSizeNESW = 6 - Size NE, SW (a size arrow pointing NE and SW like a / [slash] character.)
+> - vbSizeNS = 7 - Size N, S (a size arrow pointing up and down)
+> - vbSizeNWSE = 8 - Size NW, SE (a size arrow pointing NW and SE, like a \ [backslash] character.)
+>? - vbSizePointer = 5 - Size
+> - vbSizeWE = 9 - Size W, E (a size arrow pointing left and right)
+> - vbUpArrow = 10 - Up arrow (a size arrow pointing up only)
 >
 
 ## <a id="msgbox"></a>MsgBox ##
