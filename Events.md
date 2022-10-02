@@ -208,6 +208,64 @@ Event procedures are special subroutines that objects call automatically when a 
 > The MouseMove event is raised when the mouse is moved over the object. The MouseMove event has several parameters that provide useful information to the event. The Button parameter is an integer value that represents which button was pressed. The possible values are 1 = Left button, 2 = Right button, and 4 = Center button. See the KeyDown event for information on using bitwise boolean logic to determine which buttons were pressed. The Shift parameter works the same way for the MouseMove as it does for the KeyPress. The X and Y parameters provide the location of the mouse as it moves.
 >
 
+## <a id="OleCompleteDrag"></a>OLECompleteDrag ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
+## <a id="OleDragDrop"></a>OLEDragDrop ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
+
+## <a id="OleDragOver"></a>OLEDragOver ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
+
+## <a id="OleGiveFeedback"></a>OLEGiveFeedback ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
+
+## <a id="OleSetData"></a>OLESetData ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
+
+## <a id="OleStartDrag"></a>OLEStartDrag ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The OLE Event...
+>
+
 ## <a id="Paint"></a>Paint ##
 > ### Inputs ###
 > -
@@ -243,3 +301,4 @@ Event procedures are special subroutines that objects call automatically when a 
 >
 > The Timer Event method...
 >
+
