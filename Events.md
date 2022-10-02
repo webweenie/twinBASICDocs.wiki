@@ -34,24 +34,37 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > None
 >
-> The Click event is raised when the object is clicked with the primary mouse button (usually the left) and the mouse button is released while the mouse pointer is still over the object. In some instances, for example with the Command Button, the click event will also be raised when the object has focus and the Enter key or Spacebar is pressed.
+> The Click event is raised when the object is clicked with the primary mouse button and the mouse button is released while the mouse pointer is still over the object. In some instances, for example with the Command Button, the click event will also be raised when the object has focus and the Enter key or Spacebar is pressed.
+> **Note**: If there is an event handler for the Click event with code in it, the DblClick event will not be raised.
+> 
+> #### Event Order ####
+> The event order for the ListBox and CommandButton is MouseDown, Click, then MouseUp (Down-Click-Up).
+> The event order for the FileListBox, Label, and PictureBox is MouseDown, MouseUp, and Click (Down-Up-Click).
+>
+> #### ComboBox ####
+> The click event is also raised if the object has focus a list item is selected using the arrow keys.
 >
 > #### CommandButton ###
 > The click event is also raised if the object has focus and the Enter key or SpaceBar is pressed.
-> #### ComboBox and ListBox ####
-> The click event is also raised if the object has focus a list item is selected using the arrow keys.
+>
 > #### CheckBox ####
 > The click event is also raised when the CheckBox has focus and the SpaceBar is pressed.
+>
+> #### Frame ####
+> The click event is only raised when the primary mouse button clicks on the frame object. If any controls inside the frame are clicked, the clicked control will receive the event and the click event for the frame will not be called.
+>
+> #### ListBox ####
+> The click event is also raised if the object has focus a list item is selected using the arrow keys.
+>
 > #### OptionButton ####
 > The click event is also raised when the arrow keys are used to select an Option Button within a group.
-> #### TextBox ####
-> The click event is also raised when the object is clicked with the secondary mouse button. However, depending on the operating system, a context menu may display first and the click event is raised when the context menu is dismissed, or one of the context menu items is selected.
-> #### Frame ####
-> The click event is only raised when the primary (usually left) mouse button clicks on the frame object. If any controls inside the frame are clicked, the clicked control will receive the event and the click event for the frame will not be called.
-> #### FileListBox and DirListBox ####
-> The click event is only raised by a mouse click when the primary (usually left) mouse button clicks on the object. If the object has focus, the SpaceBar and arrow keys will also cause the click event to be raised.
+>
 > #### PictureBox ####
 > The click event is raised by a mouse click of either mouse button on the object. If the object has focus, the SpaceBar and arrow keys will also cause the click event to be raised.
+>
+> #### TextBox ####
+> The click event is also raised when the object is clicked with the secondary mouse button. However, depending on the operating system, a context menu may display first and the click event is raised when the context menu is dismissed, or one of the context menu items is selected.
+>
 
 ## <a id="DblClick"></a>DblClick ##
 > ### Inputs ###
@@ -59,7 +72,7 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > None
 >
-> the DblClick event is raised when the primary (usually left) mouse button is pressed quickly over an object twice.
+> the DblClick event is raised when the primary mouse button is pressed quickly over an object twice.
 >
 > #### Form ####
 > The DblClick event occurs when the user double-clicks an empty area of a form or on a disabled control.
@@ -74,7 +87,7 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > -
 >
-> The DragDrop Event method...
+> The DragDrop event is raised when a control is dragged over an object and the mouse button released. It will also be raised if the Drag method is used with its action argument set to 2 (Drop)
 >
 
 ## <a id="DragOver"></a>DragOver ##
@@ -101,8 +114,10 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > None
 >
-> The GotFocus event is raised when the object receives the focus. The object can get focus when it is clicked with the mouse, or by the user tabbing into the object. When an object has focus, it will receive input from the keyboard.
+> The GotFocus event is raised when the object receives the focus. The object can get focus when it is clicked with the mouse, or by the user tabbing into the object. When an object has focus, it will receive input from the keyboard. Use the TabOrder and TabIndex properties to determine if and when a control receives focus via the keyboard.
 >
+> **Note**: a control can only receive focus if it is visible and enabled.
+> 
 
 ## <a id="Hide Event (UserControl Object)"></a>Hide Event (UserControl Object) ##
 > ### Inputs ###
@@ -173,8 +188,8 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="mousedown"></a><a id="mouseup"></a>MouseDown, MouseUp Events ##
 > ### Inputs ###
-> - **Button**: [Integer](types#integer) - the ASCII value of the key pressed.
-> - **Shift**: [Integer](types#integer) - the bitwise value representing all of the shifting keys pressed.
+> - **Button**: [Button](constants#button) - the ASCII value of the key pressed.
+> - **Shift**: [KeyMask](constants#keymask) - the bitwise value representing all of the shifting keys pressed.
 > - **X**: [Integer](types#integer) - the number of pixels the mouse is from the left edge of the object's container
 > - **Y**: [Integer](types#integer) - the number of pixels the mouse is from the top edge of the object's container
 > ### Outputs ###
@@ -185,12 +200,12 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="mousemove"></a>MouseMove ##
 > ### Input Parameters ###
-> - **Button**: [Integer](types#integer) - the ASCII value of the key pressed.
-> - **Shift**: [Integer](types#integer) - the bitwise value representing all of the shifting keys pressed.
+> - **Button**: [Button](constants#button) - the ASCII value of the key pressed.
+> - **Shift**: [KeyMask](constants#keymask) - the bitwise value representing all of the shifting keys pressed.
 > - **X**: [Integer](types#integer) - the number of pixels the mouse is from the left edge of the object's container
 > - **Y**: [Integer](types#integer) - the number of pixels the mouse is from the top edge of the object's container
 >
-> The MouseMove event is raised when the mouse is moved over the object. The MouseMove event has several parameters that provide useful information to the event. The Button parameter is an integer value that represents which button was pressed. The possible values are 1 = Left button, 2 = Right button, and 4 = Center button. See the KeyDown event for information on using bitwise boolean logic to determine which buttons were pressed. The Shift parameter works the same way for the MouseMove as it does for the KeyPress. Again, see the KeyPress event for help determining which shifting keys are being pressed. The X and Y parameters provide the location of the mouse as it moves.
+> The MouseMove event is raised when the mouse is moved over the object. The MouseMove event has several parameters that provide useful information to the event. The Button parameter is an integer value that represents which button was pressed. The possible values are 1 = Left button, 2 = Right button, and 4 = Center button. See the KeyDown event for information on using bitwise boolean logic to determine which buttons were pressed. The Shift parameter works the same way for the MouseMove as it does for the KeyPress. The X and Y parameters provide the location of the mouse as it moves.
 >
 
 ## <a id="Paint"></a>Paint ##
