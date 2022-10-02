@@ -85,11 +85,11 @@ A method is an action that an object can perform. For example, the SetFocus meth
 
 ## <a id="drag"></a>Drag ##
 > ### Inputs ###
-> -
+> - Action - [DragAction](constants#dragaction)
 > ### Outputs ###
-> -
+> None
 >
-> The Drag method...
+> The Drag method begins, cancels, or ends a drag operation.
 >
 
 ## <a id="endmousecapture"></a>EndMouseCapture ##
