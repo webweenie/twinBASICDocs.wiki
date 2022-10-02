@@ -76,7 +76,7 @@ Dim strMyText as String = Text1.text
 > ### Data Type ###
 > - [String](types#string)
 > ### Description ###
-> Gets and sets the caption text. The caption is the text that is displayed on the control
+> Gets and sets the caption text. The caption is the text that is displayed on the control.
 > 
 
 ## <a id="causesvalidation"></a>CausesValidation ##
@@ -104,7 +104,7 @@ Dim strMyText as String = Text1.text
 > ### Data Type ###
 > - [DockMode](constants#dockmode)
 > ### Description ###
-> Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container. There are six potential values for the Dock property: VBDockNone, VBDockLeft, VBDockTop, VBDockRight, VBDockBottom, and VBDockFill.
+> Gets and sets the Dock property. The object can be undocked, docked against any one container edge, or set to fill the entire container.
 > 
 
 ## <a id="downPicture"></a>DownPicture ##
