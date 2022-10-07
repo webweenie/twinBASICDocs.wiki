@@ -84,8 +84,8 @@ Event procedures are special subroutines that objects call automatically when a 
 ## <a id="DragDrop"></a>DragDrop ##
 > ### Inputs ###
 > - Source As Control - the control that was dropped
-> - X As Single - the X coordinate position of the mouse when the mouse button was released
-> - Y As Single - the Y coordinate position of the mouse when the mouse button was released
+> - X As [Single](types#single) - the X coordinate position of the mouse when the mouse button was released
+> - Y As [Single](types#single) - the Y coordinate position of the mouse when the mouse button was released
 > ### Outputs ###
 > None
 >
@@ -94,7 +94,10 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="DragOver"></a>DragOver ##
 > ### Inputs ###
-> -
+> - Source As Control - the control that was dropped
+> - X As [Single](types#single) - the X coordinate position of the mouse when the mouse button was released
+> - Y As [Single](types#single) - the Y coordinate position of the mouse when the mouse button was released
+> - State As Integer [TransitionState](constants#transitionstate) - the state of the move, Enter, Leave, or Over.
 > ### Outputs ###
 > -
 >
