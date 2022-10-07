@@ -83,9 +83,11 @@ Event procedures are special subroutines that objects call automatically when a 
 
 ## <a id="DragDrop"></a>DragDrop ##
 > ### Inputs ###
-> -
+> - Source As Control - the control that was dropped
+> - X As Single - the X coordinate position of the mouse when the mouse button was released
+> - Y As Single - the Y coordinate position of the mouse when the mouse button was released
 > ### Outputs ###
-> -
+> None
 >
 > The DragDrop event is raised when a control is dragged over an object and the mouse button released. It will also be raised if the Drag method is used with its action argument set to 2 (Drop)
 >
@@ -301,4 +303,3 @@ Event procedures are special subroutines that objects call automatically when a 
 >
 > The Timer Event method...
 >
-
