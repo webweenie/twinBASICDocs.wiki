@@ -336,6 +336,12 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbYes = 6 - Yes button was pressed
 >
 
+## <a id="multiselect"></a>MultiSelect ##
+> - vbMultiSelectExtended - 2
+> - vbMultiSelectNone - 0
+> - vbMultiSelectSimple - 1
+>
+
 ## <a id="prborientation"></a>PrbOrientation ##
 > - PrbOrientationHorizontal = 0
 > - PrbOrientationVertical = 1
@@ -380,10 +386,10 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 > - WindowsFolder = 0 - The Windows folder defined in the operating system.
 >
 
-## <a id="multiselect"></a>MultiSelect ##
-> - vbMultiSelectExtended - 2
-> - vbMultiSelectNone - 0
-> - vbMultiSelectSimple - 1
+## <a id="transitionstate"></a>TransitionState ##
+> - 0 = Enter (source control is being dragged within the range of a target).
+> - 1 = Leave (source control is being dragged out of the range of a target).
+> - 2 = Over (source control has moved from one position in the target to another).
 >
 
 ## <a id="tristate"></a>Tristate ##
