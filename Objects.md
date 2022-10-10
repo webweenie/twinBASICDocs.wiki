@@ -163,6 +163,12 @@ In object-oriented programming, an object is a combination of data and the code 
 > The CategoryScale Object...
 >
 --->
+
+## <a id="class object"></a>Class Object ##
+> 
+> The Class Object...
+>
+
 <!---
 ## <a id="clipboard object"></a>Clipboard Object ##
 > ### Inputs ###
@@ -593,7 +599,7 @@ In object-oriented programming, an object is a combination of data and the code 
 > The Footnote Object...
 >
 --->
-<!---
+
 ## <a id="form object"></a>Form Object ##
 > ### Inputs ###
 > -
@@ -602,7 +608,7 @@ In object-oriented programming, an object is a combination of data and the code 
 >
 > The Form Object...
 >
---->
+
 <!---
 ## <a id="frame object"></a>Frame Object ##
 > ### Inputs ###
@@ -773,6 +779,12 @@ In object-oriented programming, an object is a combination of data and the code 
 > The Member Object...
 >
 --->
+
+## <a id="module object"></a>Module Object ##
+>
+> The Module Object...
+>
+
 <!---
 ## <a id="node object"></a>Node Object ##
 > ### Inputs ###
