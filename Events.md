@@ -295,7 +295,7 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > None
 >
-> The Scroll method...
+> The Scroll event is raised when the user scrolls the list or area within the control.
 >
 
 ## <a id="Timer"></a>Timer ##
