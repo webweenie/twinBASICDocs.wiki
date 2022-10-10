@@ -5,18 +5,12 @@ A method is an action that an object can perform. For example, the SetFocus meth
 
 ## <a id="additem"></a>AddItem ##
 > ### Inputs ###
-> Dependent on object
-> ### Outputs ###
-> -
->
-> The AddItem method adds a new item to a collection object.
->
-> ### ComboBox ###
-> #### Inputs ####
 > - Value - [String](types#string)
 > - Index - [Variant](types#variant)
 > #### Outputs ####
-> Adds a new item to a ComboBox. The Value parameter represents the string to display in the dropdown portion of the ComboBox. The Index is a zero-based index that represents the position in the dropdown list in which to insert the new item. **Note**: the index can be any numeric data type but only the integer portion is used. A string that evaluates to a number is also accepted. If a number larger than the last existing index plus one is used, the item will not be added.
+> None
+>
+> The AddItem method adds a new item to a collection object. The Value parameter represents the string to display in the control. The Index is a zero-based index that represents the position in the control in which to insert the new item. **Note**: the index can be any numeric data type but only the integer portion is used. A string that evaluates to a number is also accepted. If a number larger than the last existing index plus one is used, the item will not be added.
 
 ## <a id="changehdc"></a>Change HDC ##
 > ### Inputs ###
