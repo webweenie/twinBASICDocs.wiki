@@ -149,7 +149,7 @@ Dim strMyText as String = Text1.text
 > The FontBold, FontItalic, FontStrikethru, FontUnderline properties are all read/write at runtime and turn the various font effects on or off.
 >
 
-## <a id=fontname"></a>FontName ##
+## <a id="fontname"></a>FontName ##
 > ### Data Type ###
 > - [String](types#string)
 >
