@@ -165,7 +165,11 @@ In object-oriented programming, an object is a combination of data and the code 
 --->
 
 ## <a id="class object"></a>Class Object ##
-> 
+> ### Properties ###
+> -
+> ### Methods ###
+> -
+>
 > The Class Object...
 >
 
@@ -469,16 +473,16 @@ In object-oriented programming, an object is a combination of data and the code 
 > The Drive Object...
 >
 --->
-<!---
+
 ## <a id="err object"></a>Err Object ##
-> ### Inputs ###
+> ### Properties ###
 > -
-> ### Outputs ###
+> ### Methods ###
 > -
 >
 > The Err Object...
 >
---->
+
 <!---
 ## <a id="error object (data report designer)"></a>Error Object (Data Report Designer) ##
 > ### Inputs ###
@@ -601,6 +605,10 @@ In object-oriented programming, an object is a combination of data and the code 
 --->
 
 ## <a id="form object"></a>Form Object ##
+> ### Properties ###
+> -
+> ### Methods ###
+> -
 >
 > The Form Object...
 >
@@ -777,6 +785,10 @@ In object-oriented programming, an object is a combination of data and the code 
 --->
 
 ## <a id="module object"></a>Module Object ##
+> ### Properties ###
+> None
+> ### Methods ###
+> None
 >
 > The Module Object...
 >
