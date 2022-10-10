@@ -30,7 +30,12 @@ A method is an action that an object can perform. For example, the SetFocus meth
 >
 
 ## <a id="Clear Method"></a>Clear ##
-> The Clear method...
+> ### Inputs ###
+> None
+> #### Outputs ####
+> None
+>
+> The Clear method removes all items from a collection
 >
 
 ## <a id="clearlog Method"></a>ClearLog ##
