@@ -52,7 +52,7 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbTab = Chr(9) - Tab character
 >
 
-## <a id="checkboxconstants"></a>CheckBoxConstant ##
+## <a id="checkboxconstants"></a>CheckBoxConstants ##
 > - vbChecked = 1 - the control is checked
 > - vbGrayed = 2 - the control is checked with a grey check or a solid square.
 > - vbUnchecked = 0 - the control is unchecked
@@ -283,7 +283,7 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbListBoxStandard = 0 - displays a list of items. Multiple items can be selected if the MultiSelect property is set to True.
 >
 
-## <a id="MousePointerConstants"></a>Mouse Pointer ##
+## <a id="MousePointerConstants"></a>MousePointerConstants ##
 > - vbArrow = 1 - Normal arrow as defined by the operating system
 > - vbArrowHourglass = 13 - Arrow with hourglass (the operating sytem default arrow and hourglass together.)
 > - vbArrowQuestion = 14 - Arrow with question mark (the default arrow with a question mark next to it.)
@@ -326,7 +326,7 @@ twinBASIC has many built-in constants. Using constants, gives the developer a re
 > - vbYesNoCancel = 3 - Yes, No, and Cancel buttons
 >
 
-## <a id="msgboxreturn"></a>MsgBox Return Value ##
+## <a id="msgboxreturn"></a>MsgBoxReturnValue ##
 > - vbAbort = 3 - Abort button was pressed
 > - vbCancel = 2 - Cancel button was pressed
 > - vbIgnore = 5 - Ignore button was pressed
