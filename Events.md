@@ -99,9 +99,9 @@ Event procedures are special subroutines that objects call automatically when a 
 > - Y As [Single](types#single) - the Y coordinate position of the mouse when the mouse button was released
 > - State As Integer [TransitionState](constants#transitionstate) - the state of the move, Enter, Leave, or Over.
 > ### Outputs ###
-> -
+> None
 >
-> The DragOver Event method...
+> The DragOver Event method is raised when the user drags a control on top of the control with the DragOver event.
 >
 
 ## <a id="DropDown"></a>DropDown ##
