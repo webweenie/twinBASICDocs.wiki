@@ -306,3 +306,12 @@ Event procedures are special subroutines that objects call automatically when a 
 >
 > The Timer Event method...
 >
+
+## <a id="Validate"></a>Validate ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The Timer Event method...
+>
