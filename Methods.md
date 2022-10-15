@@ -34,10 +34,23 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > None
 > #### Outputs ####
 > None
+> 
+> #### Collection Controls ####
 >
-> The Clear method removes all items from a collection
+> The Clear method removes all items from a collection. To remove a single item, use the Remove method of the individual item.
 >
-
+> #### Clipboard, ComboBox, and ListBox Controls ####
+> 
+> Clears the contents of the control. For the ComboBox and ListBox that are bound to a data source, the clear method is not available.
+> 
+> #### Data Object ####
+>
+> The Clear method deletes the contents of a DataObject 
+>  
+> #### Err Object ####
+>
+> Explicitly clears the data object.
+> 
 ## <a id="clearlog Method"></a>ClearLog ##
 > The ClearLog method...
 >
