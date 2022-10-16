@@ -296,6 +296,24 @@ The Change event for the horizontal and vertical scroll bars is raised when the 
 > The Paint Event method...
 >
 
+## <a id="pathchange"></a>PathChange ##
+> ### Inputs ###
+> None
+> ### Outputs ###
+> None
+>
+> The PathChange event is raised by the [FileListBox](conrols#filelistbox) when the [Path](properties#path) property is updated. This can be done directly via code, or by binding the FileListBox to a DirListBox.
+>
+
+## <a id="patternchange"></a>PatternChange ##
+> ### Inputs ###
+> None
+> ### Outputs ###
+> None
+>
+> The PatternChange event is raised by the [FileListBox](conrols#filelistbox) when the [Pattern](properties#pattern) property is updated via code.
+>
+
 ## <a id="Resize"></a>Resize ##
 > ### Inputs ###
 > -
