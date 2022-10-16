@@ -27,6 +27,22 @@ Event procedures are special subroutines that objects call automatically when a 
 > The Change event for a ComboBox is raised when the data in the textbox area of the combo box is edited.
 >
 > **Note**: The Change event is not raised when an item is selected using a mouse or the keyboard. To detect a change in which item is selected use the [Click](#click) event.
+> 
+> #### DirListBox, DriveListBox ####
+> 
+> The Change event for a DirListBox and DriveListBox occur when the Path or Drive letter property is changed through code and when a directory or drive letter is double-clicked in the user interface.
+>
+> #### HScrollBar and VScrollBar ####
+> 
+The Change event for the horizontal and vertical scroll bars is raised when the Value property changes by setting the Value in code or when the scroll box within the scroll bar is moved in the user interface.
+> 
+> #### Label, PictureBox ####
+> 
+> The Change event for a Label is raised when the label Caption is changed. The Change event for a PictureBox is raised when the picture in the box is changed. The Change event for both types of controls will raise if the control is bound to a source via DDE which is updated, or if it is changed through code.
+> 
+> #### TextBox ####
+> 
+> The Change event is raised whenever the contents of the TextBox changes. This can happend via an update through the user interface, when the text is changed through code, or if the TextBox is bound via a link that updates the data.
 
 ## <a id="click"></a>Click ##
 > ### Inputs ###
@@ -99,9 +115,9 @@ Event procedures are special subroutines that objects call automatically when a 
 > - Y As [Single](types#single) - the Y coordinate position of the mouse when the mouse button was released
 > - State As Integer [TransitionState](constants#transitionstate) - the state of the move, Enter, Leave, or Over.
 > ### Outputs ###
-> None
+> -
 >
-> The DragOver Event method is raised when the user drags a control on top of the control with the DragOver event.
+> The DragOver Event method...
 >
 
 ## <a id="DropDown"></a>DropDown ##
@@ -295,19 +311,10 @@ Event procedures are special subroutines that objects call automatically when a 
 > ### Outputs ###
 > None
 >
-> The Scroll event is raised when the user scrolls the list or area within the control.
+> The Scroll method...
 >
 
 ## <a id="Timer"></a>Timer ##
-> ### Inputs ###
-> -
-> ### Outputs ###
-> -
->
-> The Timer Event method...
->
-
-## <a id="Validate"></a>Validate ##
 > ### Inputs ###
 > -
 > ### Outputs ###
