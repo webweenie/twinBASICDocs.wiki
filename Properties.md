@@ -149,7 +149,7 @@ Dim strMyText as String = Text1.text
 > The FontBold, FontItalic, FontStrikethru, FontUnderline properties are all read/write at runtime and turn the various font effects on or off.
 >
 
-## <a id="fontname"></a>FontName ##
+## <a id=fontname"></a>FontName ##
 > ### Data Type ###
 > - [String](types#string)
 >
@@ -268,6 +268,13 @@ Text1.Text = "Hello World"
 > - 
 > ### Description ###
 > Gets and sets the...
+> 
+
+## <a id="pattern"></a>Pattern ##
+> ### Data Type ###
+> - [String](types#string)
+> ### Description ###
+> Gets and sets the file search pattern for a FileListBox. The search pattern describes the 
 > 
 
 ## <a id="righttoleft"></a>RightToLeft ##
