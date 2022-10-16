@@ -11,6 +11,10 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > None
 >
 > The AddItem method adds a new item to a collection object. The Value parameter represents the string to display in the control. The Index is a zero-based index that represents the position in the control in which to insert the new item. **Note**: the index can be any numeric data type but only the integer portion is used. A string that evaluates to a number is also accepted. If a number larger than the last existing index plus one is used, the item will not be added.
+>
+> #### DriveListBox, DirListBox, FileListBox ####
+> The AddItem method is not implemented and will raise an error if called.
+>
 
 ## <a id="changehdc"></a>Change HDC ##
 > ### Inputs ###
@@ -383,18 +387,20 @@ A method is an action that an object can perform. For example, the SetFocus meth
 
 ## <a id="syncdirs"></a>SyncDirs ##
 > ### Inputs ###
-> - 
+> - Path - [String](types#string)
+> - ForceRefresh - [Boolean](types#boolean) - When set to true, forces a refresh of the [DirListBox](controls#dirlistbox)control. This is not normally necessary.
+> - ChangeSelected - [Boolean](types#boolean) - When set to true, forces the [DirListBox](controls#dirlistbox) to select the folder specified in the Path property. 
 > ### Outputs ###
-> - 
+> None
 > 
-> The SyncDirs method...
+> The SyncDirs method changes the folder shown in the [DirListBox](controls#dirlistbox).
 >
 
 ## <a id="syncdrives"></a>SyncDrives ##
 > ### Inputs ###
-> - 
+> None
 > ### Outputs ###
-> - 
+> None
 > 
 > The SyncDrives method...
 >
