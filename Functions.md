@@ -3,7 +3,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 
 ---
 ## Boolean Functions ##
- -(IsArray)[functions#IsArray]
+ - (IsArray)[functions#IsArray]
  - (IsDate) [#IsDate]
  - (IsEmpty) [#IsEmpty]
  - (IsError) [#IsError]
