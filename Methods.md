@@ -213,6 +213,19 @@ A method is an action that an object can perform. For example, the SetFocus meth
 > The Initialize method...
 >
 
+## <a id="initializedefaultvalue"></a>InitializeDefaultValue ##
+> ### Inputs ###
+> -
+> ### Outputs ###
+> -
+>
+> The InitializeDefaultValue method...
+>
+
+
+
+
+
 ## <a id="isinrect"></a>IsInRect ##
 > ### Inputs ###
 > -
