@@ -111,7 +111,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - [Len](#Len)
  - [Loc](#Loc)
  - [LOF](#LOF)
- - [LTrim, RTrim, and Trim](#LTrim, RTrim, and Trim)
+ - [LTrim](#LTrim), [RTrim](#RTrim), and [Trim](#Trim)
  - [Mid](#Mid)
  - [Replace](#Replace)
  - [Right](#Right)
