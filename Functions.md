@@ -2,135 +2,149 @@
 twinBASIC includes many built-in functions that simplify common tasks such as string manipulation, mathematical operations, and data type conversion. Functions return a value.
 
 ---
-#Conversion functions#
+# Conversion functions #
  - Asc
-Chr
-CVErr
-Format
-Hex
-Oct
-Str
-Val
-Math functions
-Abs
-Atn
-Cos
-Derived math
-Exp
-Int, Fix
-Log
-Rnd
-Sgn
-Sin
-Sqr
-Tan
-Type conversion functions
-Type conversion functions
-Other functions
-Array
-CallByName
-Choose
-Command
-CreateObject
-CurDir
-Date
-DateAdd
-DateDiff
-DatePart
-DateSerial
-DateValue
-Day
-DDB
-Dir
-DoEvents
-Environ
-EOF
-Error
-FileAttr
-FileDateTime
-FileLen
-Filter
-FormatCurrency
-FormatDateTime
-FormatNumber
-FormatPercent
-FreeFile
-FV
-GetAllSettings
-GetAttr
-GetObject
-GetSetting
-Hour
-IIf
-IMEStatus
-Input
-InputBox
-InStr
-InStrRev
-IPmt
-IRR
-IsArray
-IsDate
-IsEmpty
-IsError
-IsMissing
-IsNull
-IsNumeric
-IsObject
-Join
-LBound
-LCase
-Left
-Len
-Loc
-LOF
-LTrim, RTrim, and Trim
-MacID
-MacScript
-Mid
-Minute
-MIRR
-Month
-MonthName
-MsgBox
-Now
-NPer
-NPV
-Partition
-Pmt
-PPmt
-PV
-QBColor
-Rate
-Replace
-RGB
-Right
-Round
-Second
-Seek
-Shell
-SLN
-Space
-Spc
-Split
-StrComp
-StrConv
-String
-StrReverse
-Switch
-SYD
-Tab
-Time
-Timer
-TimeSerial
-TimeValue
-TypeName
-UBound
-UCase
-VarType
-Weekday
-WeekdayName
-Year
+ - Chr
+ - CVErr
+ - Format
+ - Hex
+ - Oct
+ - Str
+ - Val
+# Math functions #
+ - Abs
+ - Atn
+ - Cos
+# Derived math #
+ - Exp
+ - Int
+ - Fix
+ - Log
+ - Rnd
+ - Sgn
+ - Sin
+ - Sqr
+ - Tan
+# Type conversion functions #
+ - CBool(expression)
+ - CByte(expression)
+ - CCur(expression)
+ - CDate(expression)
+ - CDbl(expression)
+ - CDec(expression)
+ - CInt(expression)
+ - CLng(expression)
+ - CLngLng(expression) (Valid on 64-bit platforms only.)
+ - CLngPtr(expression)
+ - CSng(expression)
+ - CStr(expression)
+ - CVar(expression)
+
+# Other functions #
+ - Array
+ - CallByName
+ - Choose
+ - Command
+ - CreateObject
+ - CurDir
+ - Date
+ - DateAdd
+ - DateDiff
+ - DatePart
+ - DateSerial
+ - DateValue
+ - Day
+ - DDB
+ - Dir
+ - DoEvents
+ - Environ
+ - EOF
+ - Error
+ - FileAttr
+ - FileDateTime
+ - FileLen
+ - Filter
+ - FormatCurrency
+ - FormatDateTime
+ - FormatNumber
+ - FormatPercent
+ - FreeFile
+ - FV
+ - GetAllSettings
+ - GetAttr
+ - GetObject
+ - GetSetting
+ - Hour
+ - IIf
+ - IMEStatus
+ - Input
+ - InputBox
+ - InStr
+ - InStrRev
+ - IPmt
+ - IRR
+ - IsArray
+ - IsDate
+ - IsEmpty
+ - IsError
+ - IsMissing
+ - IsNull
+ - IsNumeric
+ - IsObject
+ - Join
+ - LBound
+ - LCase
+ - Left
+ - Len
+ - Loc
+ - LOF
+ - LTrim, RTrim, and Trim
+ - MacID
+ - MacScript
+ - Mid
+ - Minute
+ - MIRR
+ - Month
+ - MonthName
+ - MsgBox
+ - Now
+ - NPer
+ - NPV
+ - Partition
+ - Pmt
+ - PPmt
+ - PV
+ - QBColor
+ - Rate
+ - Replace
+ - RGB
+ - Right
+ - Round
+ - Second
+ - Seek
+ - Shell
+ - SLN
+ - Space
+ - Spc
+ - Split
+ - StrComp
+ - StrConv
+ - String
+ - StrReverse
+ - Switch
+ - SYD
+ - Tab
+ - Time
+ - Timer
+ - TimeSerial
+ - TimeValue
+ - TypeName
+ - UBound
+ - UCase
+ - VarType
+ - Weekday
+ - WeekdayName
+ - Year
 
 ---
 
