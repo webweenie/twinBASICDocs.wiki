@@ -822,7 +822,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Log Function method...
 >
 
-## <a id="LTrim, RTrim, and Trim Functions"></a>LTrim, RTrim, and Trim Functions ##
+## <a id="LTrim"></a><a id="RTrim"></a><a id="Trim"></a>LTrim, RTrim, and Trim Functions ##
 > ### Inputs ###
 > -
 > ### Outputs ###
