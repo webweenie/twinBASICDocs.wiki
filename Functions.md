@@ -2,8 +2,8 @@
 twinBASIC includes many built-in functions that simplify common tasks such as string manipulation, mathematical operations, and data type conversion. Functions return a value.
 
 ---
-# Boolean Functions #
- - (IsArray)[#IsArray]
+## Boolean Functions ##
+ -(IsArray)[functions#IsArray]
  - (IsDate) [#IsDate]
  - (IsEmpty) [#IsEmpty]
  - (IsError) [#IsError]
@@ -12,7 +12,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (IsNumeric) [#IsNumeric]
  - (IsObject) [#IsObject]
 
-# Conversion Functions #
+## Conversion Functions ##
  - (Asc) [#Asc]
  - (Chr) [#Chr]
  - (CVErr) [#CVErr]
@@ -22,7 +22,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (Str) [#Str]
  - (Val) [#Val]
 
-## Type Conversion Functions ##
+### Type Conversion Functions ###
  - (CBool(expression)) [#CBool(expression)]
  - (CByte(expression)) [#CByte(expression)]
  - (CCur(expression)) [#CCur(expression)]
@@ -37,7 +37,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (CStr(expression)) [#CStr(expression)]
  - (CVar(expression)) [#CVar(expression)]
 
-# Date/Time Functions #
+## Date/Time Functions ##
  - (Date) [#Date]
  - (DateAdd) [#DateAdd]
  - (DateDiff) [#DateDiff]
@@ -60,7 +60,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (WeekdayName) [#WeekdayName]
  - (Year) [#Year]
 
-# File Functions #
+## File Functions ##
  - (CurDir) [#CurDir]
  - (Dir) [#Dir]
  - (EOF) [#EOF]
@@ -69,7 +69,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (FileLen) [#FileLen]
  - (FreeFile) [#FreeFile]
 
-# Financial Functions #
+## Financial Functions ##
  - (FV) [#FV]
  - (IRR) [#IRR]
  - (IPmt) [#IPmt]
@@ -80,13 +80,13 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (PV) [#PV]
  - (Rate) [#Rate]
 
-# Format Functions #
+## Format Functions ##
  - (FormatCurrency) [#FormatCurrency]
  - (FormatDateTime) [#FormatDateTime]
  - (FormatNumber) [#FormatNumber]
  - (FormatPercent) [#FormatPercent]
 
-# Math Functions #
+## Math Functions ##
  - (Abs) [#Abs]
  - (Atn) [#Atn]
  - (Cos) [#Cos]
@@ -100,7 +100,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (Sqr) [#Sqr]
  - (Tan) [#Tan]
 
-# String Manipulation Functions #
+## String Manipulation Functions ##
  - (InStr) [#InStr]
  - (InStrRev) [#InStrRev]
  - (Join) [#Join]
@@ -122,7 +122,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
  - (StrReverse) [#StrReverse]
  - (UCase) [#UCase]
 
-# Other Functions #
+## Other Functions ##
  - (Array) [#Array]
  - (CallByName) [#CallByName]
  - (Choose) [#Choose]
