@@ -2,154 +2,168 @@
 twinBASIC includes many built-in functions that simplify common tasks such as string manipulation, mathematical operations, and data type conversion. Functions return a value.
 
 ---
-# Conversion functions #
- - Asc
- - Chr
- - CVErr
- - Format
- - Hex
- - Oct
- - Str
- - Val
-# Math functions #
- - Abs
- - Atn
- - Cos
-# Derived math #
- - Exp
- - Int
- - Fix
- - Log
- - Rnd
- - Sgn
- - Sin
- - Sqr
- - Tan
-# Type conversion functions #
- - CBool(expression)
- - CByte(expression)
- - CCur(expression)
- - CDate(expression)
- - CDbl(expression)
- - CDec(expression)
- - CInt(expression)
- - CLng(expression)
- - CLngLng(expression) (Valid on 64-bit platforms only.)
- - CLngPtr(expression)
- - CSng(expression)
- - CStr(expression)
- - CVar(expression)
+#Boolean Functions #
+ - (IsArray) [#IsArray]
+ - (IsDate) [#IsDate]
+ - (IsEmpty) [#IsEmpty]
+ - (IsError) [#IsError]
+ - (IsMissing) [#IsMissing]
+ - (IsNull) [#IsNull]
+ - (IsNumeric) [#IsNumeric]
+ - (IsObject) [#IsObject]
 
-# Other functions #
- - Array
- - CallByName
- - Choose
- - Command
- - CreateObject
- - CurDir
- - Date
- - DateAdd
- - DateDiff
- - DatePart
- - DateSerial
- - DateValue
- - Day
- - DDB
- - Dir
- - DoEvents
- - Environ
- - EOF
- - Error
- - FileAttr
- - FileDateTime
- - FileLen
- - Filter
- - FormatCurrency
- - FormatDateTime
- - FormatNumber
- - FormatPercent
- - FreeFile
- - FV
- - GetAllSettings
- - GetAttr
- - GetObject
- - GetSetting
- - Hour
- - IIf
- - IMEStatus
- - Input
- - InputBox
- - InStr
- - InStrRev
- - IPmt
- - IRR
- - IsArray
- - IsDate
- - IsEmpty
- - IsError
- - IsMissing
- - IsNull
- - IsNumeric
- - IsObject
- - Join
- - LBound
- - LCase
- - Left
- - Len
- - Loc
- - LOF
- - LTrim, RTrim, and Trim
- - MacID
- - MacScript
- - Mid
- - Minute
- - MIRR
- - Month
- - MonthName
- - MsgBox
- - Now
- - NPer
- - NPV
- - Partition
- - Pmt
- - PPmt
- - PV
- - QBColor
- - Rate
- - Replace
- - RGB
- - Right
- - Round
- - Second
- - Seek
- - Shell
- - SLN
- - Space
- - Spc
- - Split
- - StrComp
- - StrConv
- - String
- - StrReverse
- - Switch
- - SYD
- - Tab
- - Time
- - Timer
- - TimeSerial
- - TimeValue
- - TypeName
- - UBound
- - UCase
- - VarType
- - Weekday
- - WeekdayName
- - Year
+# Conversion Functions #
+ - (Asc) [#Asc]
+ - (Chr) [#Chr]
+ - (CVErr) [#CVErr]
+ - (Format) [#Format]
+ - (Hex) [#Hex]
+ - (Oct) [#Oct]
+ - (Str) [#Str]
+ - (Val) [#Val]
+
+## Type Conversion Functions ##
+ - (CBool(expression)) [#CBool(expression)]
+ - (CByte(expression)) [#CByte(expression)]
+ - (CCur(expression)) [#CCur(expression)]
+ - (CDate(expression)) [#CDate(expression)]
+ - (CDbl(expression)) [#CDbl(expression)]
+ - (CDec(expression)) [#CDec(expression)]
+ - (CInt(expression)) [#CInt(expression)]
+ - (CLng(expression)) [#CLng(expression)]
+ - (CLngLng(expression) (Valid on 64-bit platforms only.)) [#CLngLng(expression) (Valid on 64-bit platforms only.)]
+ - (CLngPtr(expression)) [#CLngPtr(expression)]
+ - (CSng(expression)) [#CSng(expression)]
+ - (CStr(expression)) [#CStr(expression)]
+ - (CVar(expression)) [#CVar(expression)]
+
+# Date/Time Functions #
+ - (Date) [#Date]
+ - (DateAdd) [#DateAdd]
+ - (DateDiff) [#DateDiff]
+ - (DatePart) [#DatePart]
+ - (DateSerial) [#DateSerial]
+ - (DateValue) [#DateValue]
+ - (Day) [#Day]
+ - (Hour) [#Hour]
+ - (IsDate) [#IsDate]
+ - (Minute) [#Minute]
+ - (Month) [#Month]
+ - (MonthName) [#MonthName]
+ - (Now) [#Now]
+ - (Second) [#Second]
+ - (Time) [#Time]
+ - (Timer) [#Timer]
+ - (TimeSerial) [#TimeSerial]
+ - (TimeValue) [#TimeValue]
+ - (Weekday) [#Weekday]
+ - (WeekdayName) [#WeekdayName]
+ - (Year) [#Year]
+
+# File Functions #
+ - (CurDir) [#CurDir]
+ - (Dir) [#Dir]
+ - (EOF) [#EOF]
+ - (FileAttr) [#FileAttr]
+ - (FileDateTime) [#FileDateTime]
+ - (FileLen) [#FileLen]
+ - (FreeFile) [#FreeFile]
+
+# Financial Functions #
+ - (FV) [#FV]
+ - (IRR) [#IRR]
+ - (IPmt) [#IPmt]
+ - (NPer) [#NPer]
+ - (NPV) [#NPV]
+ - (Pmt) [#Pmt]
+ - (PPmt) [#PPmt]
+ - (PV) [#PV]
+ - (Rate) [#Rate]
+
+# Format Functions #
+ - (FormatCurrency) [#FormatCurrency]
+ - (FormatDateTime) [#FormatDateTime]
+ - (FormatNumber) [#FormatNumber]
+ - (FormatPercent) [#FormatPercent]
+
+# Math Functions #
+ - (Abs) [#Abs]
+ - (Atn) [#Atn]
+ - (Cos) [#Cos]
+ - (Exp) [#Exp]
+ - (Int) [#Int]
+ - (Fix) [#Fix]
+ - (Log) [#Log]
+ - (Rnd) [#Rnd]
+ - (Sgn) [#Sgn]
+ - (Sin) [#Sin]
+ - (Sqr) [#Sqr]
+ - (Tan) [#Tan]
+
+# String Manipulation Functions #
+ - (InStr) [#InStr]
+ - (InStrRev) [#InStrRev]
+ - (Join) [#Join]
+ - (LBound) [#LBound]
+ - (LCase) [#LCase]
+ - (Left) [#Left]
+ - (Len) [#Len]
+ - (Loc) [#Loc]
+ - (LOF) [#LOF]
+ - (LTrim, RTrim, and Trim) [#LTrim, RTrim, and Trim]
+ - (Mid) [#Mid]
+ - (Replace) [#Replace]
+ - (Right) [#Right]
+ - (Seek) [#Seek]
+ - (Split) [#Split]
+ - (StrComp) [#StrComp]
+ - (StrConv) [#StrConv]
+ - (String) [#String]
+ - (StrReverse) [#StrReverse]
+ - (UCase) [#UCase]
+
+# Other Functions #
+ - (Array) [#Array]
+ - (CallByName) [#CallByName]
+ - (Choose) [#Choose]
+ - (Command) [#Command]
+ - (CreateObject) [#CreateObject]
+ - (DDB) [#DDB]
+ - (DoEvents) [#DoEvents]
+ - (Environ) [#Environ]
+ - (Error) [#Error]
+ - (Filter) [#Filter]
+ - (GetAllSettings) [#GetAllSettings]
+ - (GetAttr) [#GetAttr]
+ - (GetObject) [#GetObject]
+ - (GetSetting) [#GetSetting]
+ - (IIf) [#IIf]
+ - (IMEStatus) [#IMEStatus]
+ - (Input) [#Input]
+ - (InputBox) [#InputBox]
+ - (MacID) [#MacID]
+ - (MacScript) [#MacScript]
+ - (MIRR) [#MIRR]
+ - (MsgBox) [#MsgBox]
+ - (Partition) [#Partition]
+ - (QBColor) [#QBColor]
+ - (RGB) [#RGB]
+ - (Round) [#Round]
+ - (Shell) [#Shell]
+ - (SLN) [#SLN]
+ - (Space) [#Space]
+ - (Spc) [#Spc]
+ - (Switch) [#Switch]
+ - (SYD) [#SYD]
+ - (Tab) [#Tab]
+ - (TypeName) [#TypeName]
+ - (UBound) [#UBound]
+ - (VarType) [#VarType]
 
 ---
 
 
-## <a id="Abs Function"></a>Abs Function ##
+## <a id="Abs"></a>Abs Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -158,7 +172,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Abs Function method...
 >
 
-## <a id="Array Function"></a>Array Function ##
+## <a id="Array"></a>Array Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -167,7 +181,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Array Function method...
 >
 
-## <a id="Asc Function"></a>Asc Function ##
+## <a id="Asc"></a>Asc Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -176,7 +190,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Asc Function method...
 >
 
-## <a id="Atn Function"></a>Atn Function ##
+## <a id="Atn"></a>Atn Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -185,7 +199,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Atn Function method...
 >
 
-## <a id="CallByName Function"></a>CallByName Function ##
+## <a id="CallByName"></a>CallByName Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -194,7 +208,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The CallByName Function method...
 >
 
-## <a id="Choose Function"></a>Choose Function ##
+## <a id="Choose"></a>Choose Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -203,7 +217,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Choose Function method...
 >
 
-## <a id="Chr Function"></a>Chr Function ##
+## <a id="Chr"></a>Chr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -212,7 +226,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Chr Function method...
 >
 
-## <a id="Command Function"></a>Command Function ##
+## <a id="Command"></a>Command Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -221,7 +235,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Command Function method...
 >
 
-## <a id="Cos Function"></a>Cos Function ##
+## <a id="Cos"></a>Cos Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -230,7 +244,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Cos Function method...
 >
 
-## <a id="CreateObject Function"></a>CreateObject Function ##
+## <a id="CreateObject"></a>CreateObject Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -239,7 +253,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The CreateObject Function method...
 >
 
-## <a id="CurDir Function"></a>CurDir Function ##
+## <a id="CurDir"></a>CurDir Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -248,7 +262,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The CurDir Function method...
 >
 
-## <a id="CVErr Function"></a>CVErr Function ##
+## <a id="CVErr"></a>CVErr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -257,7 +271,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The CVErr Function method...
 >
 
-## <a id="Date Function"></a>Date Function ##
+## <a id="Date"></a>Date Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -266,7 +280,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Date Function method...
 >
 
-## <a id="DateAdd Function"></a>DateAdd Function ##
+## <a id="DateAdd"></a>DateAdd Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -275,7 +289,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DateAdd Function method...
 >
 
-## <a id="DateDiff Function"></a>DateDiff Function ##
+## <a id="DateDiff"></a>DateDiff Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -284,7 +298,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DateDiff Function method...
 >
 
-## <a id="DatePart Function"></a>DatePart Function ##
+## <a id="DatePart"></a>DatePart Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -293,7 +307,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DatePart Function method...
 >
 
-## <a id="DateSerial Function"></a>DateSerial Function ##
+## <a id="DateSerial"></a>DateSerial Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -302,7 +316,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DateSerial Function method...
 >
 
-## <a id="DateValue Function"></a>DateValue Function ##
+## <a id="DateValue"></a>DateValue Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -311,7 +325,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DateValue Function method...
 >
 
-## <a id="Day Function"></a>Day Function ##
+## <a id="Day"></a>Day Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -320,7 +334,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Day Function method...
 >
 
-## <a id="DDB Function"></a>DDB Function ##
+## <a id="DDB"></a>DDB Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -329,7 +343,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DDB Function method...
 >
 
-## <a id="Dir Function"></a>Dir Function ##
+## <a id="Dir"></a>Dir Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -338,7 +352,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Dir Function method...
 >
 
-## <a id="DoEvents Function"></a>DoEvents Function ##
+## <a id="DoEvents"></a>DoEvents Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -347,7 +361,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The DoEvents Function method...
 >
 
-## <a id="Environ Function"></a>Environ Function ##
+## <a id="Environ"></a>Environ Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -356,7 +370,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Environ Function method...
 >
 
-## <a id="EOF Function"></a>EOF Function ##
+## <a id="EOF"></a>EOF Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -365,7 +379,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The EOF Function method...
 >
 
-## <a id="Error Function"></a>Error Function ##
+## <a id="Error"></a>Error Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -374,7 +388,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Error Function method...
 >
 
-## <a id="Exp Function"></a>Exp Function ##
+## <a id="Exp"></a>Exp Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -383,7 +397,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Exp Function method...
 >
 
-## <a id="FileAttr Function"></a>FileAttr Function ##
+## <a id="FileAttr"></a>FileAttr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -392,7 +406,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FileAttr Function method...
 >
 
-## <a id="FileDateTime Function"></a>FileDateTime Function ##
+## <a id="FileDateTime"></a>FileDateTime Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -401,7 +415,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FileDateTime Function method...
 >
 
-## <a id="FileLen Function"></a>FileLen Function ##
+## <a id="FileLen"></a>FileLen Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -410,7 +424,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FileLen Function method...
 >
 
-## <a id="Filter Function"></a>Filter Function ##
+## <a id="Filter"></a>Filter Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -419,7 +433,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Filter Function method...
 >
 
-## <a id="Format Function"></a>Format Function ##
+## <a id="Format"></a>Format Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -428,7 +442,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Format Function method...
 >
 
-## <a id="FormatCurrency Function"></a>FormatCurrency Function ##
+## <a id="FormatCurrency"></a>FormatCurrency Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -437,7 +451,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FormatCurrency Function method...
 >
 
-## <a id="FormatDateTime Function"></a>FormatDateTime Function ##
+## <a id="FormatDateTime"></a>FormatDateTime Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -446,7 +460,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FormatDateTime Function method...
 >
 
-## <a id="FormatNumber Function"></a>FormatNumber Function ##
+## <a id="FormatNumber"></a>FormatNumber Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -455,7 +469,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FormatNumber Function method...
 >
 
-## <a id="FormatPercent Function"></a>FormatPercent Function ##
+## <a id="FormatPercent"></a>FormatPercent Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -464,7 +478,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FormatPercent Function method...
 >
 
-## <a id="FreeFile Function"></a>FreeFile Function ##
+## <a id="FreeFile"></a>FreeFile Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -473,7 +487,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FreeFile Function method...
 >
 
-## <a id="FV Function"></a>FV Function ##
+## <a id="FV"></a>FV Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -482,7 +496,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The FV Function method...
 >
 
-## <a id="GetAllSettings Function"></a>GetAllSettings Function ##
+## <a id="GetAllSettings"></a>GetAllSettings Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -491,7 +505,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The GetAllSettings Function method...
 >
 
-## <a id="GetAttr Function"></a>GetAttr Function ##
+## <a id="GetAttr"></a>GetAttr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -500,7 +514,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The GetAttr Function method...
 >
 
-## <a id="GetAutoServerSettings Function"></a>GetAutoServerSettings Function ##
+## <a id="GetAutoServerSettings"></a>GetAutoServerSettings Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -509,7 +523,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The GetAutoServerSettings Function method...
 >
 
-## <a id="GetObject Function"></a>GetObject Function ##
+## <a id="GetObject"></a>GetObject Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -518,7 +532,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The GetObject Function method...
 >
 
-## <a id="GetSetting Function"></a>GetSetting Function ##
+## <a id="GetSetting"></a>GetSetting Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -527,7 +541,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The GetSetting Function method...
 >
 
-## <a id="Hex Function"></a>Hex Function ##
+## <a id="Hex"></a>Hex Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -536,7 +550,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Hex Function method...
 >
 
-## <a id="Hour Function"></a>Hour Function ##
+## <a id="Hour"></a>Hour Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -545,7 +559,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Hour Function method...
 >
 
-## <a id="IIf Function"></a>IIf Function ##
+## <a id="IIf"></a>IIf Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -554,7 +568,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IIf Function method...
 >
 
-## <a id="IMEStatus Function"></a>IMEStatus Function ##
+## <a id="IMEStatus"></a>IMEStatus Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -563,7 +577,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IMEStatus Function method...
 >
 
-## <a id="Input Function"></a>Input Function ##
+## <a id="Input"></a>Input Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -572,7 +586,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Input Function method...
 >
 
-## <a id="InputBox Function"></a>InputBox Function ##
+## <a id="InputBox"></a>InputBox Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -581,7 +595,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The InputBox Function method...
 >
 
-## <a id="InStr Function"></a>InStr Function ##
+## <a id="InStr"></a>InStr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -590,7 +604,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The InStr Function method...
 >
 
-## <a id="InStrRev Function"></a>InStrRev Function ##
+## <a id="InStrRev"></a>InStrRev Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -608,7 +622,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Int, Fix Functions method...
 >
 
-## <a id="IPmt Function"></a>IPmt Function ##
+## <a id="IPmt"></a>IPmt Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -617,7 +631,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IPmt Function method...
 >
 
-## <a id="IRR Function"></a>IRR Function ##
+## <a id="IRR"></a>IRR Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -626,7 +640,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IRR Function method...
 >
 
-## <a id="IsArray Function"></a>IsArray Function ##
+## <a id="IsArray"></a>IsArray Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -635,7 +649,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsArray Function method...
 >
 
-## <a id="IsDate Function"></a>IsDate Function ##
+## <a id="IsDate"></a>IsDate Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -644,7 +658,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsDate Function method...
 >
 
-## <a id="IsEmpty Function"></a>IsEmpty Function ##
+## <a id="IsEmpty"></a>IsEmpty Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -653,7 +667,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsEmpty Function method...
 >
 
-## <a id="IsError Function"></a>IsError Function ##
+## <a id="IsError"></a>IsError Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -662,7 +676,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsError Function method...
 >
 
-## <a id="IsMissing Function"></a>IsMissing Function ##
+## <a id="IsMissing"></a>IsMissing Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -671,7 +685,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsMissing Function method...
 >
 
-## <a id="IsNull Function"></a>IsNull Function ##
+## <a id="IsNull"></a>IsNull Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -680,7 +694,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsNull Function method...
 >
 
-## <a id="IsNumeric Function"></a>IsNumeric Function ##
+## <a id="IsNumeric"></a>IsNumeric Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -689,7 +703,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsNumeric Function method...
 >
 
-## <a id="IsObject Function"></a>IsObject Function ##
+## <a id="IsObject"></a>IsObject Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -698,7 +712,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The IsObject Function method...
 >
 
-## <a id="Join Function"></a>Join Function ##
+## <a id="Join"></a>Join Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -707,7 +721,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Join Function method...
 >
 
-## <a id="LBound Function"></a>LBound Function ##
+## <a id="LBound"></a>LBound Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -716,7 +730,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LBound Function method...
 >
 
-## <a id="LCase Function"></a>LCase Function ##
+## <a id="LCase"></a>LCase Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -725,7 +739,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LCase Function method...
 >
 
-## <a id="Left Function"></a>Left Function ##
+## <a id="Left"></a>Left Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -734,7 +748,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Left Function method...
 >
 
-## <a id="Len Function"></a>Len Function ##
+## <a id="Len"></a>Len Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -743,7 +757,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Len Function method...
 >
 
-## <a id="LoadPicture Function"></a>LoadPicture Function ##
+## <a id="LoadPicture"></a>LoadPicture Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -752,7 +766,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LoadPicture Function method...
 >
 
-## <a id="LoadResData Function"></a>LoadResData Function ##
+## <a id="LoadResData"></a>LoadResData Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -761,7 +775,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LoadResData Function method...
 >
 
-## <a id="LoadResPicture Function"></a>LoadResPicture Function ##
+## <a id="LoadResPicture"></a>LoadResPicture Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -770,7 +784,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LoadResPicture Function method...
 >
 
-## <a id="LoadResString Function"></a>LoadResString Function ##
+## <a id="LoadResString"></a>LoadResString Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -779,7 +793,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LoadResString Function method...
 >
 
-## <a id="Loc Function"></a>Loc Function ##
+## <a id="Loc"></a>Loc Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -788,7 +802,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Loc Function method...
 >
 
-## <a id="LOF Function"></a>LOF Function ##
+## <a id="LOF"></a>LOF Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -797,7 +811,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The LOF Function method...
 >
 
-## <a id="Log Function"></a>Log Function ##
+## <a id="Log"></a>Log Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -824,7 +838,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Math Functions method...
 >
 
-## <a id="Mid Function"></a>Mid Function ##
+## <a id="Mid"></a>Mid Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -833,7 +847,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Mid Function method...
 >
 
-## <a id="Minute Function"></a>Minute Function ##
+## <a id="Minute"></a>Minute Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -842,7 +856,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Minute Function method...
 >
 
-## <a id="MIRR Function"></a>MIRR Function ##
+## <a id="MIRR"></a>MIRR Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -851,7 +865,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The MIRR Function method...
 >
 
-## <a id="Month Function"></a>Month Function ##
+## <a id="Month"></a>Month Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -860,7 +874,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Month Function method...
 >
 
-## <a id="MonthName Function"></a>MonthName Function ##
+## <a id="MonthName"></a>MonthName Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -869,7 +883,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The MonthName Function method...
 >
 
-## <a id="MsgBox Function"></a>MsgBox Function ##
+## <a id="MsgBox"></a>MsgBox Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -878,7 +892,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The MsgBox Function method...
 >
 
-## <a id="Now Function"></a>Now Function ##
+## <a id="Now"></a>Now Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -887,7 +901,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Now Function method...
 >
 
-## <a id="NPer Function"></a>NPer Function ##
+## <a id="NPer"></a>NPer Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -896,7 +910,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The NPer Function method...
 >
 
-## <a id="NPV Function"></a>NPV Function ##
+## <a id="NPV"></a>NPV Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -905,7 +919,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The NPV Function method...
 >
 
-## <a id="Oct Function"></a>Oct Function ##
+## <a id="Oct"></a>Oct Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -914,7 +928,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Oct Function method...
 >
 
-## <a id="Partition Function"></a>Partition Function ##
+## <a id="Partition"></a>Partition Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -923,7 +937,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Partition Function method...
 >
 
-## <a id="Pmt Function"></a>Pmt Function ##
+## <a id="Pmt"></a>Pmt Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -932,7 +946,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Pmt Function method...
 >
 
-## <a id="PPmt Function"></a>PPmt Function ##
+## <a id="PPmt"></a>PPmt Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -941,7 +955,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The PPmt Function method...
 >
 
-## <a id="PV Function"></a>PV Function ##
+## <a id="PV"></a>PV Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -950,7 +964,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The PV Function method...
 >
 
-## <a id="QBColor Function"></a>QBColor Function ##
+## <a id="QBColor"></a>QBColor Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -968,7 +982,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The RandomFill Property method...
 >
 
-## <a id="Rate Function"></a>Rate Function ##
+## <a id="Rate"></a>Rate Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -1382,7 +1396,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The RepeaterBindings Property method...
 >
 
-## <a id="Replace Function"></a>Replace Function ##
+## <a id="Replace"></a>Replace Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -1535,7 +1549,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Revision Property method...
 >
 
-## <a id="RGB Function"></a>RGB Function ##
+## <a id="RGB"></a>RGB Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -1544,7 +1558,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The RGB Function method...
 >
 
-## <a id="Right Function"></a>Right Function ##
+## <a id="Right"></a>Right Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -1760,7 +1774,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The RightToLeft Property (TextBox Control) method...
 >
 
-## <a id="Rnd Function"></a>Rnd Function ##
+## <a id="Rnd"></a>Rnd Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -1796,7 +1810,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Rotation Property method...
 >
 
-## <a id="Round Function"></a>Round Function ##
+## <a id="Round"></a>Round Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2066,7 +2080,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The RunUserName Property method...
 >
 
-## <a id="Second Function"></a>Second Function ##
+## <a id="Second"></a>Second Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2075,7 +2089,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Second Function method...
 >
 
-## <a id="Seek Function"></a>Seek Function ##
+## <a id="Seek"></a>Seek Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2084,7 +2098,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Seek Function method...
 >
 
-## <a id="Sgn Function"></a>Sgn Function ##
+## <a id="Sgn"></a>Sgn Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2093,7 +2107,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Sgn Function method...
 >
 
-## <a id="Shell Function"></a>Shell Function ##
+## <a id="Shell"></a>Shell Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2102,7 +2116,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Shell Function method...
 >
 
-## <a id="Sin Function"></a>Sin Function ##
+## <a id="Sin"></a>Sin Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2111,7 +2125,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Sin Function method...
 >
 
-## <a id="SLN Function"></a>SLN Function ##
+## <a id="SLN"></a>SLN Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2120,7 +2134,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The SLN Function method...
 >
 
-## <a id="Space Function"></a>Space Function ##
+## <a id="Space"></a>Space Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2129,7 +2143,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Space Function method...
 >
 
-## <a id="Spc Function"></a>Spc Function ##
+## <a id="Spc"></a>Spc Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2138,7 +2152,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Spc Function method...
 >
 
-## <a id="Split Function"></a>Split Function ##
+## <a id="Split"></a>Split Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2147,7 +2161,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Split Function method...
 >
 
-## <a id="Sqr Function"></a>Sqr Function ##
+## <a id="Sqr"></a>Sqr Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2156,7 +2170,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Sqr Function method...
 >
 
-## <a id="Str Function"></a>Str Function ##
+## <a id="Str"></a>Str Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2165,7 +2179,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Str Function method...
 >
 
-## <a id="StrComp Function"></a>StrComp Function ##
+## <a id="StrComp"></a>StrComp Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2174,7 +2188,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The StrComp Function method...
 >
 
-## <a id="StrConv Function"></a>StrConv Function ##
+## <a id="StrConv"></a>StrConv Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2183,7 +2197,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The StrConv Function method...
 >
 
-## <a id="String Function"></a>String Function ##
+## <a id="String"></a>String Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2192,7 +2206,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The String Function method...
 >
 
-## <a id="StrReverse Function"></a>StrReverse Function ##
+## <a id="StrReverse"></a>StrReverse Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2201,7 +2215,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The StrReverse Function method...
 >
 
-## <a id="Switch Function"></a>Switch Function ##
+## <a id="Switch"></a>Switch Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2210,7 +2224,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Switch Function method...
 >
 
-## <a id="SYD Function"></a>SYD Function ##
+## <a id="SYD"></a>SYD Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2921,7 +2935,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Type Property (VBA Add-In Object Model) method...
 >
 
-## <a id="UBound Function"></a>UBound Function ##
+## <a id="UBound"></a>UBound Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2930,7 +2944,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The UBound Function method...
 >
 
-## <a id="UCase Function"></a>UCase Function ##
+## <a id="UCase"></a>UCase Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2939,7 +2953,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The UCase Function method...
 >
 
-## <a id="Weekday Function"></a>Weekday Function ##
+## <a id="Weekday"></a>Weekday Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2948,7 +2962,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The Weekday Function method...
 >
 
-## <a id="WeekdayName Function"></a>WeekdayName Function ##
+## <a id="WeekdayName"></a>WeekdayName Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
@@ -2957,7 +2971,7 @@ twinBASIC includes many built-in functions that simplify common tasks such as st
 > The WeekdayName Function method...
 >
 
-## <a id="Year Function"></a>Year Function ##
+## <a id="Year"></a>Year Function ##
 > ### Inputs ###
 > -
 > ### Outputs ###
